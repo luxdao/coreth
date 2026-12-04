@@ -7,8 +7,8 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/luxfi/geth/common"
-	gethvm "github.com/luxfi/geth/core/vm"
+	"lux.network/geth/common"
+	gethvm "lux.network/geth/core/vm"
 )
 
 // ecrecoverAddr is the canonical Ethereum precompile address for

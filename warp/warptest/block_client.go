@@ -8,12 +8,12 @@ import (
 	"context"
 	"slices"
 
-	"github.com/luxfi/consensus/core/choices"
-	"github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/consensus/engine/chain/block/blocktest"
-	consensustest "github.com/luxfi/consensus/test/helpers"
-	"github.com/luxfi/database"
-	"github.com/luxfi/ids"
+	"lux.network/consensus/core/choices"
+	"lux.network/consensus/engine/chain/block"
+	"lux.network/consensus/engine/chain/block/blocktest"
+	consensustest "lux.network/consensus/test/helpers"
+	"lux.network/database"
+	"lux.network/ids"
 )
 
 // EmptyBlockClient returns an error if a block is requested

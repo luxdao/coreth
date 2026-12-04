@@ -7,8 +7,8 @@ package blockgascost
 import (
 	"math"
 
-	"github.com/luxfi/coreth/utils"
-	safemath "github.com/luxfi/math"
+	"lux.network/coreth/utils"
+	safemath "lux.network/math"
 )
 
 const (

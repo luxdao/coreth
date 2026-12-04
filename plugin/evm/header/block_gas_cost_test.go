@@ -7,10 +7,10 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/luxfi/coreth/params/extras"
-	"github.com/luxfi/coreth/plugin/evm/customtypes"
-	"github.com/luxfi/coreth/plugin/evm/upgrade/blockgascost"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/coreth/params/extras"
+	"lux.network/coreth/plugin/evm/customtypes"
+	"lux.network/coreth/plugin/evm/upgrade/blockgascost"
+	"lux.network/geth/core/types"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )

@@ -5,8 +5,8 @@ package message
 import (
 	"fmt"
 
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/ids"
+	"lux.network/crypto"
+	"lux.network/ids"
 )
 
 type BlockSyncSummaryParser struct{}

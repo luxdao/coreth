@@ -5,8 +5,8 @@
 package genesisparams
 
 import (
-	"github.com/luxfi/constants"
-	"github.com/luxfi/coreth/utils"
+	"lux.network/constants"
+	"lux.network/coreth/utils"
 )
 
 const (

@@ -32,7 +32,7 @@ import (
 	"testing"
 	"time"
 
-	ethparams "github.com/luxfi/geth/params"
+	ethparams "lux.network/geth/params"
 )
 
 // Note: This file tests config compatibility. With the simplified Lux chain config

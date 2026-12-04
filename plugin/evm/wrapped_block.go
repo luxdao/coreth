@@ -10,26 +10,26 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/coreth/core"
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/coreth/params/extras"
-	"github.com/luxfi/coreth/plugin/evm/customtypes"
-	"github.com/luxfi/coreth/plugin/evm/extension"
-	"github.com/luxfi/coreth/plugin/evm/header"
-	"github.com/luxfi/coreth/precompile/precompileconfig"
-	"github.com/luxfi/coreth/predicate"
+	"lux.network/constants"
+	"lux.network/coreth/core"
+	"lux.network/coreth/params"
+	"lux.network/coreth/params/extras"
+	"lux.network/coreth/plugin/evm/customtypes"
+	"lux.network/coreth/plugin/evm/extension"
+	"lux.network/coreth/plugin/evm/header"
+	"lux.network/coreth/precompile/precompileconfig"
+	"lux.network/coreth/predicate"
 
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/rlp"
-	"github.com/luxfi/geth/trie"
-	log "github.com/luxfi/log"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/types"
+	"lux.network/geth/rlp"
+	"lux.network/geth/trie"
+	log "lux.network/log"
 
-	"github.com/luxfi/consensus/engine/chain/block"
+	"lux.network/consensus/engine/chain/block"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 )
 
 var (

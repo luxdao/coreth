@@ -6,7 +6,7 @@ package extras
 import (
 	"testing"
 
-	"github.com/luxfi/coreth/utils"
+	"lux.network/coreth/utils"
 	"github.com/stretchr/testify/assert"
 )
 

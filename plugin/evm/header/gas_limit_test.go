@@ -7,13 +7,13 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/luxfi/coreth/params/extras"
-	"github.com/luxfi/coreth/plugin/evm/customtypes"
-	"github.com/luxfi/coreth/plugin/evm/upgrade/lp176"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/math"
-	"github.com/luxfi/vm/components/gas"
+	"lux.network/coreth/params/extras"
+	"lux.network/coreth/plugin/evm/customtypes"
+	"lux.network/coreth/plugin/evm/upgrade/lp176"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	"lux.network/math"
+	"lux.network/vm/components/gas"
 	"github.com/stretchr/testify/require"
 )
 

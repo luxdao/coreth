@@ -8,12 +8,12 @@ import (
 	"math/big"
 
 	"github.com/holiman/uint256"
-	consensusctx "github.com/luxfi/consensus/context"
-	"github.com/luxfi/coreth/precompile/precompileconfig"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/tracing"
-	ethtypes "github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/core/vm"
+	consensusctx "lux.network/consensus/context"
+	"lux.network/coreth/precompile/precompileconfig"
+	"lux.network/geth/common"
+	"lux.network/geth/core/tracing"
+	ethtypes "lux.network/geth/core/types"
+	"lux.network/geth/core/vm"
 )
 
 // StatefulPrecompiledContract is the interface for executing a precompiled contract

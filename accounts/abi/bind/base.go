@@ -35,15 +35,15 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/luxfi/coreth/accounts/abi"
-	"github.com/luxfi/coreth/nativeasset"
-	"github.com/luxfi/coreth/rpc"
-	"github.com/luxfi/crypto"
-	cryptocommon "github.com/luxfi/crypto/common"
-	ethereum "github.com/luxfi/geth"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/event"
+	"lux.network/coreth/accounts/abi"
+	"lux.network/coreth/nativeasset"
+	"lux.network/coreth/rpc"
+	"lux.network/crypto"
+	cryptocommon "lux.network/crypto/common"
+	ethereum "lux.network/geth"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	"lux.network/geth/event"
 )
 
 const basefeeWiggleMultiplier = 2

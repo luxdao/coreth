@@ -11,10 +11,10 @@ DEFAULT_PLUGIN_DIR="${HOME}/.luxd/plugins"
 DEFAULT_VM_ID="srEXiWaHuhNyGwPUi444Tu47ZEDwxTWrbQiuD7FmgSAQ6X7Dy"
 
 # Set binary location
-binary_path=${CORETH_BINARY_PATH:-"$GOPATH/src/github.com/luxfi/node/build/plugins/evm"}
+binary_path=${CORETH_BINARY_PATH:-"$GOPATH/src/lux.network/node/build/plugins/evm"}
 
 # Lux docker hub
-DOCKERHUB_REPO="luxfi/coreth"
+DOCKERHUB_REPO="lux.network/coreth"
 
 # Current branch
 CURRENT_BRANCH=${CURRENT_BRANCH:-$(git describe --tags --exact-match 2>/dev/null || git symbolic-ref -q --short HEAD || git rev-parse --short HEAD)}

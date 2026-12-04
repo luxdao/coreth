@@ -8,9 +8,9 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/luxfi/coreth/accounts/abi"
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/geth/core/vm"
+	"lux.network/coreth/accounts/abi"
+	"lux.network/crypto"
+	"lux.network/geth/core/vm"
 )
 
 // Gas costs for stateful precompiles

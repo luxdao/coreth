@@ -6,9 +6,9 @@ package txpool
 import (
 	"container/heap"
 
-	"github.com/luxfi/coreth/plugin/evm/atomic"
+	"lux.network/coreth/plugin/evm/atomic"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 )
 
 // txEntry is used to track the [gasPrice] transactions pay to be included in

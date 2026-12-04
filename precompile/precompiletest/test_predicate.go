@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/coreth/precompile/precompileconfig"
+	"lux.network/coreth/precompile/precompileconfig"
 	"github.com/stretchr/testify/require"
 )
 

@@ -34,13 +34,13 @@ import (
 	mrand "math/rand"
 	"sync/atomic"
 
-	"github.com/luxfi/coreth/consensus"
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/common/lru"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/ethdb"
+	"lux.network/coreth/consensus"
+	"lux.network/coreth/params"
+	"lux.network/geth/common"
+	"lux.network/geth/common/lru"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/types"
+	"lux.network/geth/ethdb"
 )
 
 const (

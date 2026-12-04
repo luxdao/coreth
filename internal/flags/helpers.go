@@ -33,8 +33,8 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/luxfi/coreth/internal/version"
-	"github.com/luxfi/coreth/params"
+	"lux.network/coreth/internal/version"
+	"lux.network/coreth/params"
 	"github.com/mattn/go-isatty"
 	"github.com/urfave/cli/v2"
 )

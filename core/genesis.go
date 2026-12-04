@@ -35,21 +35,21 @@ import (
 	"math/big"
 
 	"github.com/holiman/uint256"
-	"github.com/luxfi/coreth/core/extstate"
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/coreth/plugin/evm/customrawdb"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/common/hexutil"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/state"
-	"github.com/luxfi/geth/core/tracing"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/ethdb"
-	"github.com/luxfi/geth/trie"
-	"github.com/luxfi/geth/triedb"
-	"github.com/luxfi/geth/triedb/pathdb"
-	log "github.com/luxfi/log"
-	"github.com/luxfi/math"
+	"lux.network/coreth/core/extstate"
+	"lux.network/coreth/params"
+	"lux.network/coreth/plugin/evm/customrawdb"
+	"lux.network/geth/common"
+	"lux.network/geth/common/hexutil"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/state"
+	"lux.network/geth/core/tracing"
+	"lux.network/geth/core/types"
+	"lux.network/geth/ethdb"
+	"lux.network/geth/trie"
+	"lux.network/geth/triedb"
+	"lux.network/geth/triedb/pathdb"
+	log "lux.network/log"
+	"lux.network/math"
 )
 
 //go:generate go run github.com/fjl/gencodec -type Genesis -field-override genesisSpecMarshaling -out gen_genesis.go
@@ -91,7 +91,7 @@ type Genesis struct {
 	// produced with the 16-field pre-Shanghai header format; the chain
 	// activates Cancun at genesis time (cancunTime=0) for EVM bytecode
 	// only, while the genesis BLOCK itself must stay in the legacy
-	// header shape to preserve hash continuity. Mirrors luxfi/geth core.
+	// header shape to preserve hash continuity. Mirrors lux.network/geth core.
 	SkipPostMergeFields bool `json:"skipPostMergeFields,omitempty"`
 }
 

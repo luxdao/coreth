@@ -36,13 +36,13 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/coreth/internal/ethapi"
-	"github.com/luxfi/coreth/rpc"
-	ethereum "github.com/luxfi/geth"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/common/hexutil"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/event"
+	"lux.network/coreth/internal/ethapi"
+	"lux.network/coreth/rpc"
+	ethereum "lux.network/geth"
+	"lux.network/geth/common"
+	"lux.network/geth/common/hexutil"
+	"lux.network/geth/core/types"
+	"lux.network/geth/event"
 )
 
 var (

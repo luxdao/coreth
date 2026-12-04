@@ -8,10 +8,10 @@ import (
 	"errors"
 	"math/big"
 
-	"github.com/luxfi/coreth/params/extras"
-	"github.com/luxfi/coreth/utils"
-	ethparams "github.com/luxfi/geth/params"
-	"github.com/luxfi/upgrade"
+	"lux.network/coreth/params/extras"
+	"lux.network/coreth/utils"
+	ethparams "lux.network/geth/params"
+	"lux.network/upgrade"
 )
 
 const (

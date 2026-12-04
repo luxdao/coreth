@@ -7,10 +7,10 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/luxfi/coreth/plugin/evm/client"
-	log "github.com/luxfi/log"
-	"github.com/luxfi/metric/profiler"
-	"github.com/luxfi/vm/api"
+	"lux.network/coreth/plugin/evm/client"
+	log "lux.network/log"
+	"lux.network/metric/profiler"
+	"lux.network/vm/api"
 )
 
 // Admin is the API service for admin API calls

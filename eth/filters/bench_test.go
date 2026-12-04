@@ -33,13 +33,13 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/coreth/core/bloombits"
-	"github.com/luxfi/coreth/plugin/evm/customrawdb"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/common/bitutil"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/ethdb"
+	"lux.network/coreth/core/bloombits"
+	"lux.network/coreth/plugin/evm/customrawdb"
+	"lux.network/geth/common"
+	"lux.network/geth/common/bitutil"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/types"
+	"lux.network/geth/ethdb"
 )
 
 func BenchmarkBloomBits512(b *testing.B) {

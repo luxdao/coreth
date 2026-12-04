@@ -6,8 +6,8 @@ package eth
 import (
 	"encoding/binary"
 
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/ethdb"
+	"lux.network/geth/common"
+	"lux.network/geth/ethdb"
 )
 
 // bloomBitsPrefix is the database prefix for bloom bits data

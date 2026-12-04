@@ -7,11 +7,11 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/p2p"
-	"github.com/luxfi/warp"
-	"github.com/luxfi/warp/payload"
+	"lux.network/database"
+	"lux.network/ids"
+	"lux.network/p2p"
+	"lux.network/warp"
+	"lux.network/warp/payload"
 )
 
 const (

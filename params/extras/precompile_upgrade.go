@@ -8,11 +8,11 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/coreth/precompile/modules"
-	"github.com/luxfi/coreth/precompile/precompileconfig"
-	"github.com/luxfi/coreth/utils"
-	"github.com/luxfi/geth/common"
-	ethparams "github.com/luxfi/geth/params"
+	"lux.network/coreth/precompile/modules"
+	"lux.network/coreth/precompile/precompileconfig"
+	"lux.network/coreth/utils"
+	"lux.network/geth/common"
+	ethparams "lux.network/geth/params"
 )
 
 var errNoKey = errors.New("PrecompileUpgrade cannot be empty")

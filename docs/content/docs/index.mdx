@@ -93,12 +93,12 @@ The C-Chain exposes several JSON-RPC namespaces:
 
 ```bash
 # Clone the repository
-git clone https://github.com/luxfi/coreth
+git clone https://github.com/luxdao/coreth
 cd coreth
 
 # Build with the Lux node
-cd $GOPATH/src/github.com/luxfi/node
-go mod edit -replace github.com/luxfi/coreth=../coreth
+cd $GOPATH/src/lux.network/node
+go mod edit -replace lux.network/coreth=../coreth
 ./scripts/build.sh
 ```
 

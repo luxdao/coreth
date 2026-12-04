@@ -9,9 +9,9 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/luxfi/coreth/cmd/simulator/metrics"
-	"github.com/luxfi/geth/common"
-	log "github.com/luxfi/log"
+	"lux.network/coreth/cmd/simulator/metrics"
+	"lux.network/geth/common"
+	log "lux.network/log"
 )
 
 type THash interface {

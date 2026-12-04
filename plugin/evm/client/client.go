@@ -9,15 +9,15 @@ import (
 	"fmt"
 	"log/slog"
 
-	"github.com/luxfi/formatting"
+	"lux.network/formatting"
 
-	"github.com/luxfi/address"
-	"github.com/luxfi/coreth/plugin/evm/atomic"
-	"github.com/luxfi/coreth/plugin/evm/config"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/rpc"
-	"github.com/luxfi/util/json"
-	"github.com/luxfi/vm/api"
+	"lux.network/address"
+	"lux.network/coreth/plugin/evm/atomic"
+	"lux.network/coreth/plugin/evm/config"
+	"lux.network/ids"
+	"lux.network/rpc"
+	"lux.network/util/json"
+	"lux.network/vm/api"
 )
 
 // Interface compliance

@@ -8,9 +8,9 @@ import (
 	"fmt"
 	"math/big"
 
-	consensusctx "github.com/luxfi/consensus/context"
-	"github.com/luxfi/geth/common"
-	ethparams "github.com/luxfi/geth/params"
+	consensusctx "lux.network/consensus/context"
+	"lux.network/geth/common"
+	ethparams "lux.network/geth/params"
 )
 
 var (

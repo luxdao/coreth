@@ -39,8 +39,8 @@ import (
 	"slices"
 
 	"github.com/holiman/uint256"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
 )
 
 // nonceHeap is a heap.Interface implementation over 64bit unsigned integers for

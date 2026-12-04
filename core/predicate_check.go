@@ -7,13 +7,13 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/coreth/precompile/precompileconfig"
-	"github.com/luxfi/coreth/predicate"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	log "github.com/luxfi/log"
-	"github.com/luxfi/math/set"
+	"lux.network/coreth/params"
+	"lux.network/coreth/precompile/precompileconfig"
+	"lux.network/coreth/predicate"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	log "lux.network/log"
+	"lux.network/math/set"
 )
 
 var ErrMissingPredicateContext = errors.New("missing predicate context")

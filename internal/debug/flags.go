@@ -39,8 +39,8 @@ import (
 
 	"log/slog"
 
-	"github.com/luxfi/coreth/internal/flags"
-	log "github.com/luxfi/log"
+	"lux.network/coreth/internal/flags"
+	log "lux.network/log"
 	"github.com/mattn/go-colorable"
 	"github.com/mattn/go-isatty"
 	"github.com/urfave/cli/v2"

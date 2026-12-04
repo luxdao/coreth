@@ -31,12 +31,12 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/luxfi/cache/bytecache"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/ethdb"
-	"github.com/luxfi/geth/trie/trienode"
-	log "github.com/luxfi/log"
+	"lux.network/cache/bytecache"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/ethdb"
+	"lux.network/geth/trie/trienode"
+	log "lux.network/log"
 )
 
 // nodebuffer is a collection of modified trie nodes to aggregate the disk

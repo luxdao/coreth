@@ -33,13 +33,13 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/luxfi/coreth/core"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/coreth/core"
+	"lux.network/geth/core/types"
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/coreth/rpc"
-	"github.com/luxfi/geth/common"
+	"lux.network/coreth/params"
+	"lux.network/coreth/rpc"
+	"lux.network/geth/common"
 )
 
 func TestFeeHistory(t *testing.T) {

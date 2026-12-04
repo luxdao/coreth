@@ -9,15 +9,15 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/luxfi/coreth/plugin/evm/customrawdb"
-	"github.com/luxfi/coreth/plugin/evm/message"
-	synccommon "github.com/luxfi/coreth/sync"
-	statesyncclient "github.com/luxfi/coreth/sync/client"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/ethdb"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/math/set"
+	"lux.network/coreth/plugin/evm/customrawdb"
+	"lux.network/coreth/plugin/evm/message"
+	synccommon "lux.network/coreth/sync"
+	statesyncclient "lux.network/coreth/sync/client"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/ethdb"
+	"lux.network/ids"
+	"lux.network/math/set"
 )
 
 const (

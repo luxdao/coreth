@@ -6,11 +6,11 @@ package txpool
 import (
 	"testing"
 
-	consensustest "github.com/luxfi/consensus/test/helpers"
-	"github.com/luxfi/coreth/plugin/evm/atomic"
-	"github.com/luxfi/coreth/plugin/evm/atomic/atomictest"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/metric"
+	consensustest "lux.network/consensus/test/helpers"
+	"lux.network/coreth/plugin/evm/atomic"
+	"lux.network/coreth/plugin/evm/atomic/atomictest"
+	"lux.network/ids"
+	"lux.network/metric"
 	"github.com/stretchr/testify/require"
 )
 

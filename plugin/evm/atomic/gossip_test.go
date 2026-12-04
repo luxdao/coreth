@@ -6,8 +6,8 @@ package atomic
 import (
 	"testing"
 
-	"github.com/luxfi/crypto/secp256k1"
-	"github.com/luxfi/vm/components/verify"
+	"lux.network/crypto/secp256k1"
+	"lux.network/vm/components/verify"
 	"github.com/stretchr/testify/require"
 )
 

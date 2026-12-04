@@ -33,9 +33,9 @@ import (
 	"math/rand"
 	"testing"
 
-	"github.com/luxfi/coreth/utils"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/ethdb/memorydb"
+	"lux.network/coreth/utils"
+	"lux.network/geth/common"
+	"lux.network/geth/ethdb/memorydb"
 )
 
 func copyDestructs(destructs map[common.Hash]struct{}) map[common.Hash]struct{} {

@@ -19,81 +19,81 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/metric"
+	"lux.network/metric"
 
-	"github.com/luxfi/atomic"
-	"github.com/luxfi/cache/lru"
-	"github.com/luxfi/cache/metercacher"
-	"github.com/luxfi/consensus"
-	consensusconfig "github.com/luxfi/consensus/config"
-	"github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/versiondb"
-	"github.com/luxfi/filesystem/perms"
-	"github.com/luxfi/ids"
-	corethlog "github.com/luxfi/log"
-	log "github.com/luxfi/log"
-	"github.com/luxfi/metric/profiler"
-	"github.com/luxfi/p2p"
-	p2pgossip "github.com/luxfi/p2p/gossip"
-	"github.com/luxfi/runtime"
-	"github.com/luxfi/timer/mockable"
-	"github.com/luxfi/version"
-	"github.com/luxfi/vm"
-	"github.com/luxfi/vm/chain"
-	"github.com/luxfi/vm/components/gas"
-	luxwarp "github.com/luxfi/warp"
+	"lux.network/atomic"
+	"lux.network/cache/lru"
+	"lux.network/cache/metercacher"
+	"lux.network/consensus"
+	consensusconfig "lux.network/consensus/config"
+	"lux.network/consensus/engine/chain/block"
+	"lux.network/constants"
+	"lux.network/database"
+	"lux.network/database/versiondb"
+	"lux.network/filesystem/perms"
+	"lux.network/ids"
+	corethlog "lux.network/log"
+	log "lux.network/log"
+	"lux.network/metric/profiler"
+	"lux.network/p2p"
+	p2pgossip "lux.network/p2p/gossip"
+	"lux.network/runtime"
+	"lux.network/timer/mockable"
+	"lux.network/version"
+	"lux.network/vm"
+	"lux.network/vm/chain"
+	"lux.network/vm/components/gas"
+	luxwarp "lux.network/warp"
 
-	"github.com/luxfi/coreth/consensus/dummy"
-	"github.com/luxfi/coreth/core"
-	"github.com/luxfi/coreth/core/txpool"
-	"github.com/luxfi/coreth/eth"
-	"github.com/luxfi/coreth/eth/ethconfig"
-	corethmetrics "github.com/luxfi/coreth/metrics/gatherer"
-	"github.com/luxfi/coreth/miner"
-	"github.com/luxfi/coreth/network"
-	"github.com/luxfi/coreth/node"
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/coreth/params/extras"
-	"github.com/luxfi/coreth/plugin/evm/config"
-	"github.com/luxfi/coreth/plugin/evm/customrawdb"
-	"github.com/luxfi/coreth/plugin/evm/extension"
-	"github.com/luxfi/coreth/plugin/evm/gossip"
-	"github.com/luxfi/coreth/plugin/evm/message"
-	"github.com/luxfi/coreth/plugin/evm/upgrade/lp176"
-	"github.com/luxfi/coreth/plugin/evm/vmerrors"
-	warpcontract "github.com/luxfi/coreth/precompile/contracts/warp"
-	"github.com/luxfi/coreth/precompile/precompileconfig"
-	"github.com/luxfi/coreth/rpc"
-	statesyncclient "github.com/luxfi/coreth/sync/client"
-	"github.com/luxfi/coreth/sync/client/stats"
-	"github.com/luxfi/coreth/sync/handlers"
-	handlerstats "github.com/luxfi/coreth/sync/handlers/stats"
-	vmsync "github.com/luxfi/coreth/sync/vm"
-	utilsrpc "github.com/luxfi/coreth/utils/rpc"
-	"github.com/luxfi/coreth/warp"
+	"lux.network/coreth/consensus/dummy"
+	"lux.network/coreth/core"
+	"lux.network/coreth/core/txpool"
+	"lux.network/coreth/eth"
+	"lux.network/coreth/eth/ethconfig"
+	corethmetrics "lux.network/coreth/metrics/gatherer"
+	"lux.network/coreth/miner"
+	"lux.network/coreth/network"
+	"lux.network/coreth/node"
+	"lux.network/coreth/params"
+	"lux.network/coreth/params/extras"
+	"lux.network/coreth/plugin/evm/config"
+	"lux.network/coreth/plugin/evm/customrawdb"
+	"lux.network/coreth/plugin/evm/extension"
+	"lux.network/coreth/plugin/evm/gossip"
+	"lux.network/coreth/plugin/evm/message"
+	"lux.network/coreth/plugin/evm/upgrade/lp176"
+	"lux.network/coreth/plugin/evm/vmerrors"
+	warpcontract "lux.network/coreth/precompile/contracts/warp"
+	"lux.network/coreth/precompile/precompileconfig"
+	"lux.network/coreth/rpc"
+	statesyncclient "lux.network/coreth/sync/client"
+	"lux.network/coreth/sync/client/stats"
+	"lux.network/coreth/sync/handlers"
+	handlerstats "lux.network/coreth/sync/handlers/stats"
+	vmsync "lux.network/coreth/sync/vm"
+	utilsrpc "lux.network/coreth/utils/rpc"
+	"lux.network/coreth/warp"
 
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/types"
-	gethvm "github.com/luxfi/geth/core/vm"
-	"github.com/luxfi/geth/ethdb"
-	"github.com/luxfi/geth/metrics"
-	"github.com/luxfi/geth/rlp"
-	"github.com/luxfi/geth/triedb"
-	"github.com/luxfi/geth/triedb/hashdb"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/types"
+	gethvm "lux.network/geth/core/vm"
+	"lux.network/geth/ethdb"
+	"lux.network/geth/metrics"
+	"lux.network/geth/rlp"
+	"lux.network/geth/triedb"
+	"lux.network/geth/triedb/hashdb"
 
 	// Force-load tracer engine to trigger registration
 	//
 	// We must import this package (not referenced elsewhere) so that the native "callTracer"
 	// is added to a map of client-accessible tracers. In geth, this is done
 	// inside of cmd/geth.
-	_ "github.com/luxfi/geth/eth/tracers/js"
-	_ "github.com/luxfi/geth/eth/tracers/native"
+	_ "lux.network/geth/eth/tracers/js"
+	_ "lux.network/geth/eth/tracers/native"
 
 	// Force-load precompiles to trigger registration
-	_ "github.com/luxfi/coreth/precompile/registry"
+	_ "lux.network/coreth/precompile/registry"
 )
 
 var (
@@ -377,7 +377,7 @@ func (v *VM) installSecurityProfile() error {
 
 // constantTimeEqual48 compares two 48-byte hashes in constant time.
 // Mirrors the helper in genesis/pkg/genesis/security_profile.go;
-// duplicated here so the coreth plugin doesn't import luxfi/genesis.
+// duplicated here so the coreth plugin doesn't import lux.network/genesis.
 func constantTimeEqual48(a, b []byte) bool {
 	if len(a) != 48 || len(b) != 48 {
 		return false
@@ -488,7 +488,7 @@ func (v *VM) Initialize(
 
 	// Enable debug-level metrics that might impact runtime performance
 	// Note: MetricsExpensiveEnabled config is stored but expensive metrics
-	// are handled internally by luxfi/metric package
+	// are handled internally by lux.network/metric package
 	_ = v.config.MetricsExpensiveEnabled // Keep config but don't use geth metrics
 
 	v.shutdownChan = make(chan struct{}, 1)

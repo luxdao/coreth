@@ -5,10 +5,10 @@
 package precompileconfig
 
 import (
-	consensusctx "github.com/luxfi/consensus/context"
-	"github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/warp"
+	consensusctx "lux.network/consensus/context"
+	"lux.network/consensus/engine/chain/block"
+	"lux.network/geth/common"
+	"lux.network/warp"
 )
 
 // StatefulPrecompileConfig defines the interface for a stateful precompile to

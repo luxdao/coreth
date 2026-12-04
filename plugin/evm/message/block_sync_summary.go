@@ -7,11 +7,11 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/ids"
+	"lux.network/consensus/engine/chain/block"
+	"lux.network/ids"
 
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/geth/common"
+	"lux.network/crypto"
+	"lux.network/geth/common"
 )
 
 var _ Syncable = (*BlockSyncSummary)(nil)

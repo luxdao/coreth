@@ -34,18 +34,18 @@ import (
 
 	"slices"
 
-	"github.com/luxfi/coreth/core"
-	"github.com/luxfi/coreth/params"
-	customheader "github.com/luxfi/coreth/plugin/evm/header"
-	"github.com/luxfi/coreth/plugin/evm/upgrade/lp176"
-	"github.com/luxfi/coreth/rpc"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/common/lru"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/event"
-	"github.com/luxfi/timer/mockable"
+	"lux.network/coreth/core"
+	"lux.network/coreth/params"
+	customheader "lux.network/coreth/plugin/evm/header"
+	"lux.network/coreth/plugin/evm/upgrade/lp176"
+	"lux.network/coreth/rpc"
+	"lux.network/geth/common"
+	"lux.network/geth/common/lru"
+	"lux.network/geth/core/types"
+	"lux.network/geth/event"
+	"lux.network/timer/mockable"
 
-	log "github.com/luxfi/log"
+	log "lux.network/log"
 )
 
 const (

@@ -13,21 +13,21 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 
-	"github.com/luxfi/coreth/consensus/dummy"
-	"github.com/luxfi/coreth/core"
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/coreth/plugin/evm/message"
-	clientstats "github.com/luxfi/coreth/sync/client/stats"
-	"github.com/luxfi/coreth/sync/handlers"
-	handlerstats "github.com/luxfi/coreth/sync/handlers/stats"
-	"github.com/luxfi/coreth/sync/statesync/statesynctest"
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/triedb"
+	"lux.network/coreth/consensus/dummy"
+	"lux.network/coreth/core"
+	"lux.network/coreth/params"
+	"lux.network/coreth/plugin/evm/message"
+	clientstats "lux.network/coreth/sync/client/stats"
+	"lux.network/coreth/sync/handlers"
+	handlerstats "lux.network/coreth/sync/handlers/stats"
+	"lux.network/coreth/sync/statesync/statesynctest"
+	"lux.network/crypto"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/types"
+	"lux.network/geth/triedb"
 )
 
 func TestGetCode(t *testing.T) {

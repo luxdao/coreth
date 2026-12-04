@@ -15,10 +15,10 @@ import (
 	"math/big"
 	"testing"
 
-	consensusconfig "github.com/luxfi/consensus/config"
-	"github.com/luxfi/coreth/plugin/evm/config"
-	"github.com/luxfi/geth/core/types"
-	gethvm "github.com/luxfi/geth/core/vm"
+	consensusconfig "lux.network/consensus/config"
+	"lux.network/coreth/plugin/evm/config"
+	"lux.network/geth/core/types"
+	gethvm "lux.network/geth/core/vm"
 )
 
 // strictPQPin returns a coreth LuxSecurityProfilePin for the canonical

@@ -8,17 +8,17 @@ import (
 	"fmt"
 	"math/rand"
 
-	"github.com/luxfi/coreth/plugin/evm/atomic"
+	"lux.network/coreth/plugin/evm/atomic"
 
-	consensusctx "github.com/luxfi/consensus/context"
-	"github.com/luxfi/coreth/params/extras"
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/crypto/secp256k1"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/util/wrappers"
-	luxatomic "github.com/luxfi/vm/chains/atomic"
-	"github.com/luxfi/vm/components/verify"
+	consensusctx "lux.network/consensus/context"
+	"lux.network/coreth/params/extras"
+	"lux.network/crypto"
+	"lux.network/crypto/secp256k1"
+	"lux.network/ids"
+	"lux.network/math/set"
+	"lux.network/util/wrappers"
+	luxatomic "lux.network/vm/chains/atomic"
+	"lux.network/vm/components/verify"
 )
 
 // TestTxCodec is an atomic.Manager whose unsigned-tx dispatch only knows

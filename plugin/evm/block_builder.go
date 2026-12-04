@@ -10,13 +10,13 @@ import (
 
 	"github.com/holiman/uint256"
 
-	"github.com/luxfi/concurrent/lock"
-	consensusctx "github.com/luxfi/consensus/context"
-	"github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/coreth/core"
-	"github.com/luxfi/coreth/core/txpool"
-	"github.com/luxfi/coreth/plugin/evm/extension"
-	log "github.com/luxfi/log"
+	"lux.network/concurrent/lock"
+	consensusctx "lux.network/consensus/context"
+	"lux.network/consensus/engine/chain/block"
+	"lux.network/coreth/core"
+	"lux.network/coreth/core/txpool"
+	"lux.network/coreth/plugin/evm/extension"
+	log "lux.network/log"
 )
 
 const (

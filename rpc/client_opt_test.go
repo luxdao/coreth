@@ -15,7 +15,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/luxfi/coreth/rpc"
+	"lux.network/coreth/rpc"
 )
 
 // This example configures a HTTP-based RPC client with two options - one setting the

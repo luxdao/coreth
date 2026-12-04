@@ -4,7 +4,7 @@
 package utils
 
 import (
-	"github.com/luxfi/vm/tests/fixture/tmpnet"
+	"lux.network/vm/tests/fixture/tmpnet"
 )
 
 const proposerVMUseCurrentHeightKey = "proposervm-use-current-height"

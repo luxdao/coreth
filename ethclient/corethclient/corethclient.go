@@ -34,12 +34,12 @@ import (
 	"runtime"
 	"runtime/debug"
 
-	"github.com/luxfi/coreth/ethclient"
-	"github.com/luxfi/coreth/rpc"
-	ethereum "github.com/luxfi/geth"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/common/hexutil"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/coreth/ethclient"
+	"lux.network/coreth/rpc"
+	ethereum "lux.network/geth"
+	"lux.network/geth/common"
+	"lux.network/geth/common/hexutil"
+	"lux.network/geth/core/types"
 )
 
 // Client is a wrapper around rpc.Client that implements geth-specific functionality.

@@ -39,8 +39,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/geth/metrics"
-	log "github.com/luxfi/log"
+	"lux.network/geth/metrics"
+	log "lux.network/log"
 	"golang.org/x/time/rate"
 )
 

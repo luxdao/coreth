@@ -7,8 +7,8 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/luxfi/geth/common"
-	log "github.com/luxfi/log"
+	"lux.network/geth/common"
+	log "lux.network/log"
 )
 
 var errPebbleNotSupported = errors.New("import mode requires pebble database support (build with -tags=pebble)")

@@ -35,10 +35,10 @@ import (
 	"time"
 
 	"github.com/holiman/uint256"
-	"github.com/luxfi/coreth/core/txpool"
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/coreth/core/txpool"
+	"lux.network/crypto"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
 )
 
 func TestTransactionPriceNonceSortLegacy(t *testing.T) {

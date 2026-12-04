@@ -8,26 +8,26 @@ import (
 	"errors"
 	"net/http"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/versiondb"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/p2p"
-	"github.com/luxfi/timer/mockable"
+	"lux.network/database"
+	"lux.network/database/versiondb"
+	"lux.network/ids"
+	"lux.network/p2p"
+	"lux.network/timer/mockable"
 
-	"github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/metric"
+	"lux.network/consensus/engine/chain/block"
+	"lux.network/metric"
 
-	"github.com/luxfi/coreth/consensus/dummy"
-	"github.com/luxfi/coreth/core"
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/coreth/params/extras"
-	"github.com/luxfi/coreth/plugin/evm/config"
-	"github.com/luxfi/coreth/plugin/evm/message"
-	synccommon "github.com/luxfi/coreth/sync"
-	"github.com/luxfi/coreth/sync/handlers"
+	"lux.network/coreth/consensus/dummy"
+	"lux.network/coreth/core"
+	"lux.network/coreth/params"
+	"lux.network/coreth/params/extras"
+	"lux.network/coreth/plugin/evm/config"
+	"lux.network/coreth/plugin/evm/message"
+	synccommon "lux.network/coreth/sync"
+	"lux.network/coreth/sync/handlers"
 
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
 )
 
 var (

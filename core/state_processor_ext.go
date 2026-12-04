@@ -8,13 +8,13 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/luxfi/coreth/core/extstate"
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/coreth/precompile/contract"
-	"github.com/luxfi/coreth/precompile/modules"
-	"github.com/luxfi/geth/core/state"
-	"github.com/luxfi/geth/core/tracing"
-	log "github.com/luxfi/log"
+	"lux.network/coreth/core/extstate"
+	"lux.network/coreth/params"
+	"lux.network/coreth/precompile/contract"
+	"lux.network/coreth/precompile/modules"
+	"lux.network/geth/core/state"
+	"lux.network/geth/core/tracing"
+	log "lux.network/log"
 )
 
 // ApplyPrecompileActivations checks if any of the precompiles specified by the chain config are enabled or disabled by the block

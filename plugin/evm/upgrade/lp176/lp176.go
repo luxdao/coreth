@@ -14,9 +14,9 @@ import (
 	"sort"
 
 	"github.com/holiman/uint256"
-	safemath "github.com/luxfi/math"
-	"github.com/luxfi/util/wrappers"
-	"github.com/luxfi/vm/components/gas"
+	safemath "lux.network/math"
+	"lux.network/util/wrappers"
+	"lux.network/vm/components/gas"
 )
 
 const (

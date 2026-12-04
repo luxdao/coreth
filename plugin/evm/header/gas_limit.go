@@ -7,10 +7,10 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/coreth/params/extras"
-	"github.com/luxfi/coreth/plugin/evm/customtypes"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/math"
+	"lux.network/coreth/params/extras"
+	"lux.network/coreth/plugin/evm/customtypes"
+	"lux.network/geth/core/types"
+	"lux.network/math"
 )
 
 var (

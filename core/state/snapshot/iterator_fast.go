@@ -34,7 +34,7 @@ import (
 
 	"slices"
 
-	"github.com/luxfi/geth/common"
+	"lux.network/geth/common"
 )
 
 // weightedIterator is a iterator with an assigned weight. It is used to prioritise

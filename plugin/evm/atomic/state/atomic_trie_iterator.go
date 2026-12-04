@@ -7,13 +7,13 @@ import (
 	"encoding/binary"
 	"fmt"
 
-	corethatomic "github.com/luxfi/coreth/plugin/evm/atomic"
+	corethatomic "lux.network/coreth/plugin/evm/atomic"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/util/wrappers"
-	"github.com/luxfi/vm/chains/atomic"
+	"lux.network/ids"
+	"lux.network/util/wrappers"
+	"lux.network/vm/chains/atomic"
 
-	"github.com/luxfi/geth/trie"
+	"lux.network/geth/trie"
 )
 
 type atomicTrieIterator struct {

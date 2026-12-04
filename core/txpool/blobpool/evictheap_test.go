@@ -33,8 +33,8 @@ import (
 	"testing"
 
 	"github.com/holiman/uint256"
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/geth/common"
+	"lux.network/coreth/params"
+	"lux.network/geth/common"
 )
 
 var rand = mrand.New(mrand.NewSource(1))

@@ -3,7 +3,7 @@
 
 package atomic
 
-import "github.com/luxfi/constants"
+import "lux.network/constants"
 
 // Canonical atomic-tx accounting constants. Under activate-all-implicitly there
 // ones (no per-upgrade variants).

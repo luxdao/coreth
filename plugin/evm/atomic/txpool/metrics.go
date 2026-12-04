@@ -4,7 +4,7 @@
 package txpool
 
 import (
-	metricspkg "github.com/luxfi/geth/metrics"
+	metricspkg "lux.network/geth/metrics"
 )
 
 type metrics struct {

@@ -7,12 +7,12 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/coreth/plugin/evm/atomic"
-	"github.com/luxfi/coreth/plugin/evm/config"
-	"github.com/luxfi/ids"
-	log "github.com/luxfi/log"
-	"github.com/luxfi/metric"
-	"github.com/luxfi/p2p/gossip"
+	"lux.network/coreth/plugin/evm/atomic"
+	"lux.network/coreth/plugin/evm/config"
+	"lux.network/ids"
+	log "lux.network/log"
+	"lux.network/metric"
+	"lux.network/p2p/gossip"
 )
 
 var (

@@ -20,8 +20,8 @@
 package simulated
 
 import (
-	"github.com/luxfi/coreth/eth/ethconfig"
-	"github.com/luxfi/coreth/node"
+	"lux.network/coreth/eth/ethconfig"
+	"lux.network/coreth/node"
 )
 
 // WithBlockGasLimit configures the simulated backend to target a specific gas limit

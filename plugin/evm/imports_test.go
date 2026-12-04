@@ -46,7 +46,7 @@ func getDependencies(packageName string) (map[string]struct{}, error) {
 
 func TestMustNotImport(t *testing.T) {
 	withRepo := func(pkg string) string {
-		const repo = "github.com/luxfi/coreth"
+		const repo = "lux.network/coreth"
 		return fmt.Sprintf("%s/%s", repo, pkg)
 	}
 	mustNotImport := map[string][]string{

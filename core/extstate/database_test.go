@@ -10,14 +10,14 @@ import (
 	"testing"
 
 	"github.com/holiman/uint256"
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/state"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/trie/trienode"
-	"github.com/luxfi/geth/triedb"
-	"github.com/luxfi/geth/triedb/hashdb"
+	"lux.network/crypto"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/state"
+	"lux.network/geth/core/types"
+	"lux.network/geth/trie/trienode"
+	"lux.network/geth/triedb"
+	"lux.network/geth/triedb/hashdb"
 	"github.com/stretchr/testify/require"
 )
 
@@ -207,7 +207,7 @@ func (fs *fuzzState) deleteAccount(accountIndex int) {
 // until commit as opposed to after each storage update.
 // This mimics the actual handling of state commitments in the EVM where storage tries are all committed immediately
 // before updating the account trie along with the updated storage trie roots:
-// https://github.com/luxfi/geth/blob/0bfe4a0380c86d7c9bf19fe84368b9695fcb96c7/core/state/statedb.go#L1155
+// https://github.com/luxdao/geth/blob/0bfe4a0380c86d7c9bf19fe84368b9695fcb96c7/core/state/statedb.go#L1155
 //
 // If we attempt to commit the storage tries after each operation, then attempting to re-open the storage trie
 // with an updated storage trie root from ethDatabase will fail since the storage trie root will not have been

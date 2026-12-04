@@ -6,13 +6,13 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/database"
+	"lux.network/consensus/engine/chain/block"
+	"lux.network/database"
 
-	"github.com/luxfi/coreth/core"
-	synccommon "github.com/luxfi/coreth/sync"
+	"lux.network/coreth/core"
+	synccommon "lux.network/coreth/sync"
 
-	log "github.com/luxfi/log"
+	log "lux.network/log"
 )
 
 var errProviderNotSet = fmt.Errorf("provider not set")

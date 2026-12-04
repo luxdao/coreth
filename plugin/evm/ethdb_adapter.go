@@ -6,11 +6,11 @@ package evm
 import (
 	"bytes"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/geth/ethdb"
+	"lux.network/database"
+	"lux.network/geth/ethdb"
 )
 
-// ethdbAdapter wraps a luxfi/database.Database to satisfy geth's ethdb.KeyValueStore.
+// ethdbAdapter wraps a lux.network/database.Database to satisfy geth's ethdb.KeyValueStore.
 type ethdbAdapter struct {
 	db database.Database
 }

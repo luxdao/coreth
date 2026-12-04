@@ -6,7 +6,7 @@ package extstate
 import (
 	"testing"
 
-	"github.com/luxfi/geth/common"
+	"lux.network/geth/common"
 	"github.com/stretchr/testify/assert"
 )
 

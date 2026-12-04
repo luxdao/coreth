@@ -6,9 +6,9 @@ package utils
 import (
 	"context"
 
-	validators "github.com/luxfi/consensus/validator"
-	"github.com/luxfi/consensus/validator/validatorstest"
-	"github.com/luxfi/ids"
+	validators "lux.network/consensus/validator"
+	"lux.network/consensus/validator/validatorstest"
+	"lux.network/ids"
 )
 
 func NewTestValidatorState() *validatorstest.State {

@@ -4,7 +4,7 @@
 package extras
 
 import (
-	"github.com/luxfi/upgrade"
+	"lux.network/upgrade"
 )
 
 // luxGenesisTimestamp pins the Lux C-Chain genesis-activation timestamp.

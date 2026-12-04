@@ -6,8 +6,8 @@ package customtypes
 import (
 	"sync"
 
-	"github.com/luxfi/geth/common"
-	ethtypes "github.com/luxfi/geth/core/types"
+	"lux.network/geth/common"
+	ethtypes "lux.network/geth/core/types"
 )
 
 // Extra data storage using sync.Map for thread-safe access

@@ -12,20 +12,20 @@ import (
 
 	"golang.org/x/sync/semaphore"
 
-	log "github.com/luxfi/log"
-	"github.com/luxfi/metric"
+	log "lux.network/log"
+	"lux.network/metric"
 
-	"github.com/luxfi/atomic"
-	consensuscontext "github.com/luxfi/consensus/context"
-	validators "github.com/luxfi/consensus/validator"
-	consensusversion "github.com/luxfi/consensus/version"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/p2p"
+	"lux.network/atomic"
+	consensuscontext "lux.network/consensus/context"
+	validators "lux.network/consensus/validator"
+	consensusversion "lux.network/consensus/version"
+	"lux.network/constants"
+	"lux.network/ids"
+	"lux.network/math/set"
+	"lux.network/p2p"
 
-	"github.com/luxfi/coreth/network/stats"
-	"github.com/luxfi/coreth/plugin/evm/message"
+	"lux.network/coreth/network/stats"
+	"lux.network/coreth/plugin/evm/message"
 )
 
 // AppSender provides the interface for sending application-level messages
@@ -539,7 +539,7 @@ func (n *network) nextRequestID() uint32 {
 
 // IsNetworkRequest checks if the given requestID is a request for this network handler (even-numbered requestIDs)
 // SDK requests are odd-numbered requestIDs
-// (see invariant: https://github.com/luxfi/node/blob/v1.13.0/network/p2p/router.go#L83)
+// (see invariant: https://github.com/luxdao/node/blob/v1.13.0/network/p2p/router.go#L83)
 func IsNetworkRequest(requestID uint32) bool {
 	return requestID%2 == 0
 }

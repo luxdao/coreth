@@ -7,9 +7,9 @@ import (
 	"fmt"
 	"sort"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/coreth/utils"
-	"github.com/luxfi/geth/common"
+	"lux.network/constants"
+	"lux.network/coreth/utils"
+	"lux.network/geth/common"
 )
 
 var (

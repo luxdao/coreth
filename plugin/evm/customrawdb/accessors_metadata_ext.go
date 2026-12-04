@@ -7,9 +7,9 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/ethdb"
-	"github.com/luxfi/geth/rlp"
+	"lux.network/geth/common"
+	"lux.network/geth/ethdb"
+	"lux.network/geth/rlp"
 )
 
 // writeCurrentTimeMarker writes a marker of the current time in the db at `key`.

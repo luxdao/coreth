@@ -33,18 +33,18 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/luxfi/coreth/internal/blocktest"
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/rlp"
-	"github.com/luxfi/math"
+	"lux.network/coreth/internal/blocktest"
+	"lux.network/coreth/params"
+	"lux.network/crypto"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	"lux.network/geth/rlp"
+	"lux.network/math"
 
 	// This test file has to be in package types_test to avoid a circular
 	// dependency when importing `params`. We dot-import the package to mimic
 	// regular same-package behaviour.
-	. "github.com/luxfi/coreth/plugin/evm/customtypes"
+	. "lux.network/coreth/plugin/evm/customtypes"
 )
 
 // TestBlockEncoding tests that blocks can be RLP encoded and decoded

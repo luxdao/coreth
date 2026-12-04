@@ -8,17 +8,17 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/luxfi/coreth/plugin/evm/atomic"
-	"github.com/luxfi/coreth/plugin/evm/atomic/txpool"
-	"github.com/luxfi/coreth/plugin/evm/client"
-	"github.com/luxfi/formatting"
-	"github.com/luxfi/ids"
-	log "github.com/luxfi/log"
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/util/json"
-	lux "github.com/luxfi/utxo"
-	"github.com/luxfi/vm/api"
-	luxatomic "github.com/luxfi/vm/chains/atomic"
+	"lux.network/coreth/plugin/evm/atomic"
+	"lux.network/coreth/plugin/evm/atomic/txpool"
+	"lux.network/coreth/plugin/evm/client"
+	"lux.network/formatting"
+	"lux.network/ids"
+	log "lux.network/log"
+	"lux.network/math/set"
+	"lux.network/util/json"
+	lux "lux.network/utxo"
+	"lux.network/vm/api"
+	luxatomic "lux.network/vm/chains/atomic"
 )
 
 const (

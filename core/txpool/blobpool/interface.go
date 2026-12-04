@@ -28,10 +28,10 @@
 package blobpool
 
 import (
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/state"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/coreth/params"
+	"lux.network/geth/common"
+	"lux.network/geth/core/state"
+	"lux.network/geth/core/types"
 )
 
 // BlockChain defines the minimal set of methods needed to back a blob pool with

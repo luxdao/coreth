@@ -18,18 +18,18 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/warp"
+	"lux.network/ids"
+	"lux.network/math/set"
+	"lux.network/warp"
 
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/geth/common"
+	"lux.network/crypto"
+	"lux.network/geth/common"
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/luxfi/coreth/core"
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/coreth/core"
+	"lux.network/coreth/params"
+	"lux.network/geth/core/types"
 )
 
 func fundAddressByGenesis(addrs []common.Address) (string, error) {

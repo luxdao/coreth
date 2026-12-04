@@ -10,38 +10,38 @@ import (
 	"math/big"
 
 	"github.com/holiman/uint256"
-	"github.com/luxfi/coreth/params/extras"
-	"github.com/luxfi/geth/core/tracing"
+	"lux.network/coreth/params/extras"
+	"lux.network/geth/core/tracing"
 
-	consensusctx "github.com/luxfi/consensus/context"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/crypto/secp256k1"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/ids"
-	luxfiids "github.com/luxfi/ids"
-	log "github.com/luxfi/log"
-	"github.com/luxfi/math"
-	"github.com/luxfi/math/set"
-	luxutil "github.com/luxfi/util"
-	"github.com/luxfi/util/wrappers"
-	lux "github.com/luxfi/utxo"
-	"github.com/luxfi/utxo/secp256k1fx"
-	"github.com/luxfi/vm/chains/atomic"
+	consensusctx "lux.network/consensus/context"
+	"lux.network/constants"
+	"lux.network/crypto/secp256k1"
+	"lux.network/geth/common"
+	"lux.network/ids"
+	luxfiids "lux.network/ids"
+	log "lux.network/log"
+	"lux.network/math"
+	"lux.network/math/set"
+	luxutil "lux.network/util"
+	"lux.network/util/wrappers"
+	lux "lux.network/utxo"
+	"lux.network/utxo/secp256k1fx"
+	"lux.network/vm/chains/atomic"
 )
 
-// luxfiidsEqual compares a luxfi/ids.ID with a node/ids.ID
+// luxfiidsEqual compares a lux.network/ids.ID with a node/ids.ID
 func luxfiidsEqual(a luxfiids.ID, b ids.ID) bool {
 	return bytes.Equal(a[:], b[:])
 }
 
-// luxfiidsToNodeID converts luxfi/ids.ID to node/ids.ID
+// luxfiidsToNodeID converts lux.network/ids.ID to node/ids.ID
 func luxfiidsToNodeID(id luxfiids.ID) ids.ID {
 	var nodeID ids.ID
 	copy(nodeID[:], id[:])
 	return nodeID
 }
 
-// nodeIDToLuxfiids converts node/ids.ID to luxfi/ids.ID
+// nodeIDToLuxfiids converts node/ids.ID to lux.network/ids.ID
 func nodeIDToLuxfiids(id ids.ID) luxfiids.ID {
 	var luxfiID luxfiids.ID
 	copy(luxfiID[:], id[:])

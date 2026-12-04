@@ -24,7 +24,7 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/luxfi/coreth/params"
+	"lux.network/coreth/params"
 )
 
 func TestCalcExcessBlobGas(t *testing.T) {

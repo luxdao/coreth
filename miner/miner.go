@@ -29,15 +29,15 @@
 package miner
 
 import (
-	"github.com/luxfi/coreth/consensus"
-	"github.com/luxfi/coreth/core"
-	"github.com/luxfi/coreth/core/txpool"
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/coreth/precompile/precompileconfig"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/event"
-	"github.com/luxfi/timer/mockable"
+	"lux.network/coreth/consensus"
+	"lux.network/coreth/core"
+	"lux.network/coreth/core/txpool"
+	"lux.network/coreth/params"
+	"lux.network/coreth/precompile/precompileconfig"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	"lux.network/geth/event"
+	"lux.network/timer/mockable"
 )
 
 // Backend wraps all methods required for mining.

@@ -14,15 +14,15 @@ import (
 	"testing"
 	"time"
 
-	consensustest "github.com/luxfi/consensus/test/helpers"
-	consensusversion "github.com/luxfi/consensus/version"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/metric"
-	"github.com/luxfi/p2p"
+	consensustest "lux.network/consensus/test/helpers"
+	consensusversion "lux.network/consensus/version"
+	"lux.network/ids"
+	"lux.network/metric"
+	"lux.network/p2p"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/coreth/plugin/evm/message"
+	"lux.network/coreth/plugin/evm/message"
 )
 
 const (

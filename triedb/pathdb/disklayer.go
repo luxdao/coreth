@@ -32,12 +32,12 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/luxfi/cache/bytecache"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/trie/trienode"
-	"github.com/luxfi/geth/trie/triestate"
-	log "github.com/luxfi/log"
+	"lux.network/cache/bytecache"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/trie/trienode"
+	"lux.network/geth/trie/triestate"
+	log "lux.network/log"
 )
 
 // diskLayer is a low level persistent layer built on top of a key-value store.

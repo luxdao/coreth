@@ -10,10 +10,10 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/concurrent/lock"
-	consensusctx "github.com/luxfi/consensus/context"
-	"github.com/luxfi/consensus/engine/chain/block"
-	log "github.com/luxfi/log"
+	"lux.network/concurrent/lock"
+	consensusctx "lux.network/consensus/context"
+	"lux.network/consensus/engine/chain/block"
+	log "lux.network/log"
 )
 
 // TestNotifyConsensusEngine verifies that notifyConsensusEngine sends PendingTxs

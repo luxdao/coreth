@@ -7,8 +7,8 @@ Each blockchain is an instance of a Virtual Machine (VM), much like an object in
 ## Package Information
 
 - **Type**: go
-- **Module**: github.com/luxfi/coreth
-- **Repository**: github.com/luxfi/coreth
+- **Module**: lux.network/coreth
+- **Repository**: lux.network/coreth
 
 ## Directory Structure
 
@@ -67,7 +67,7 @@ bump precisely so this file does not read as current:
    `golang:1.24.6-bullseye`. Any Go >= 1.25 builder must be `bookworm` (or
    `trixie`/`alpine`), which is what the rest of the fleet uses.
 2. `RUN ./scripts/build_lux.sh` — that script no longer exists anywhere in
-   `luxfi/node`, on `main` or on any recent `v1.36.x` tag. The current entry
+   `lux.network/node`, on `main` or on any recent `v1.36.x` tag. The current entry
    point is `scripts/build.sh`.
 3. `FROM debian:11-slim` as the runtime — EOL, and glibc-incompatible with any
    builder new enough to compile this module.
@@ -108,7 +108,7 @@ if err := v.SetLastAcceptedBlock(wrappedBlock); err != nil {
 ## Integration with Lux Ecosystem
 
 This package is part of the Lux blockchain ecosystem. See the main documentation at:
-- GitHub: https://github.com/luxfi
+- GitHub: https://github.com/luxdao
 - Docs: https://docs.lux.network
 
 ---

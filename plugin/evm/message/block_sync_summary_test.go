@@ -8,8 +8,8 @@ import (
 	"encoding/base64"
 	"testing"
 
-	"github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/geth/common"
+	"lux.network/consensus/engine/chain/block"
+	"lux.network/geth/common"
 	"github.com/stretchr/testify/require"
 )
 

@@ -7,19 +7,19 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/coreth/plugin/evm/atomic"
+	"lux.network/coreth/plugin/evm/atomic"
 
-	"github.com/luxfi/database"
-	safemath "github.com/luxfi/math"
-	luxatomic "github.com/luxfi/vm/chains/atomic"
+	"lux.network/database"
+	safemath "lux.network/math"
+	luxatomic "lux.network/vm/chains/atomic"
 
-	"github.com/luxfi/coreth/params/extras"
-	"github.com/luxfi/coreth/plugin/evm/customtypes"
-	"github.com/luxfi/coreth/plugin/evm/extension"
-	"github.com/luxfi/coreth/utils"
+	"lux.network/coreth/params/extras"
+	"lux.network/coreth/plugin/evm/customtypes"
+	"lux.network/coreth/plugin/evm/extension"
+	"lux.network/coreth/utils"
 
-	"github.com/luxfi/geth/common"
-	log "github.com/luxfi/log"
+	"lux.network/geth/common"
+	log "lux.network/log"
 )
 
 var (

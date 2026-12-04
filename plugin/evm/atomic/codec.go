@@ -7,13 +7,13 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/crypto/secp256k1"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/util/wrappers"
-	lux "github.com/luxfi/utxo"
-	"github.com/luxfi/utxo/secp256k1fx"
-	luxatomic "github.com/luxfi/vm/chains/atomic"
-	"github.com/luxfi/vm/components/verify"
+	"lux.network/crypto/secp256k1"
+	"lux.network/ids"
+	"lux.network/util/wrappers"
+	lux "lux.network/utxo"
+	"lux.network/utxo/secp256k1fx"
+	luxatomic "lux.network/vm/chains/atomic"
+	"lux.network/vm/components/verify"
 )
 
 // Wire format

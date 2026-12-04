@@ -34,12 +34,12 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"github.com/luxfi/coreth/core"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/event"
-	"github.com/luxfi/geth/metrics"
-	log "github.com/luxfi/log"
+	"lux.network/coreth/core"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	"lux.network/geth/event"
+	"lux.network/geth/metrics"
+	log "lux.network/log"
 )
 
 var (

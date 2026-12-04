@@ -9,20 +9,20 @@ import (
 	"math/big"
 	"time"
 
-	"github.com/luxfi/coreth/consensus"
-	"github.com/luxfi/coreth/consensus/misc/eip4844"
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/coreth/params/extras"
-	"github.com/luxfi/coreth/plugin/evm/customtypes"
-	"github.com/luxfi/coreth/utils"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/state"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/trie"
-	"github.com/luxfi/timer/mockable"
-	"github.com/luxfi/vm/components/gas"
+	"lux.network/coreth/consensus"
+	"lux.network/coreth/consensus/misc/eip4844"
+	"lux.network/coreth/params"
+	"lux.network/coreth/params/extras"
+	"lux.network/coreth/plugin/evm/customtypes"
+	"lux.network/coreth/utils"
+	"lux.network/geth/common"
+	"lux.network/geth/core/state"
+	"lux.network/geth/core/types"
+	"lux.network/geth/trie"
+	"lux.network/timer/mockable"
+	"lux.network/vm/components/gas"
 
-	customheader "github.com/luxfi/coreth/plugin/evm/header"
+	customheader "lux.network/coreth/plugin/evm/header"
 )
 
 var (

@@ -8,12 +8,12 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/luxfi/geth/common/hexutil"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/geth/common/hexutil"
+	"lux.network/geth/core/types"
 
-	"github.com/luxfi/coreth/ethclient"
-	"github.com/luxfi/coreth/plugin/evm/customtypes"
-	"github.com/luxfi/coreth/rpc"
+	"lux.network/coreth/ethclient"
+	"lux.network/coreth/plugin/evm/customtypes"
+	"lux.network/coreth/rpc"
 )
 
 var _ ethclient.BlockHook = (*extBlockHook)(nil)

@@ -3,7 +3,7 @@
 
 package client
 
-import "github.com/luxfi/geth/common"
+import "lux.network/geth/common"
 
 func ParseEthAddress(addrStr string) (common.Address, error) {
 	if !common.IsHexAddress(addrStr) {

@@ -8,16 +8,16 @@ import (
 	"errors"
 	"fmt"
 
-	consensusctx "github.com/luxfi/consensus/context"
-	validators "github.com/luxfi/consensus/validator"
-	"github.com/luxfi/constants"
-	warpprecompile "github.com/luxfi/coreth/precompile/contracts/warp"
-	warpValidators "github.com/luxfi/coreth/warp/validators"
-	"github.com/luxfi/geth/common/hexutil"
-	"github.com/luxfi/ids"
-	log "github.com/luxfi/log"
-	"github.com/luxfi/warp"
-	"github.com/luxfi/warp/payload"
+	consensusctx "lux.network/consensus/context"
+	validators "lux.network/consensus/validator"
+	"lux.network/constants"
+	warpprecompile "lux.network/coreth/precompile/contracts/warp"
+	warpValidators "lux.network/coreth/warp/validators"
+	"lux.network/geth/common/hexutil"
+	"lux.network/ids"
+	log "lux.network/log"
+	"lux.network/warp"
+	"lux.network/warp/payload"
 )
 
 var errNoValidators = errors.New("cannot aggregate signatures from chain with no validators")

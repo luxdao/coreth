@@ -8,10 +8,10 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/coreth/plugin/evm/upgrade/lp176"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/common/hexutil"
+	"lux.network/coreth/params"
+	"lux.network/coreth/plugin/evm/upgrade/lp176"
+	"lux.network/geth/common"
+	"lux.network/geth/common/hexutil"
 	"github.com/stretchr/testify/require"
 )
 

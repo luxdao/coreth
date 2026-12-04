@@ -7,7 +7,7 @@ set -euo pipefail
 
 if [[ -z ${LUX_VERSION:-} ]]; then
   # Get module details from go.mod
-  MODULE_DETAILS="$(go list -m "github.com/luxfi/node" 2>/dev/null)"
+  MODULE_DETAILS="$(go list -m "lux.network/node" 2>/dev/null)"
 
   # Extract the version part
   LUX_VERSION="$(echo "${MODULE_DETAILS}" | awk '{print $2}')"

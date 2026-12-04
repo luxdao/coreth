@@ -4,8 +4,8 @@
 package message
 
 import (
-	"github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/geth/common"
+	"lux.network/consensus/engine/chain/block"
+	"lux.network/geth/common"
 )
 
 // Syncable extends block.StateSummary with additional getters for coreth.

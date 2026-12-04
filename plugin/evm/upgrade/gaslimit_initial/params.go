@@ -3,7 +3,7 @@
 
 package gaslimit_initial
 
-import "github.com/luxfi/coreth/utils"
+import "lux.network/coreth/utils"
 
 const (
 	// Phase 1 upgrade.

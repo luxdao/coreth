@@ -6,7 +6,7 @@ import (
 	"net/http"
 
 	"github.com/gorilla/rpc/v2"
-	"github.com/luxfi/util/json"
+	"lux.network/util/json"
 )
 
 // NewHandler returns a new Handler for a service where:

@@ -27,12 +27,12 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/coreth/accounts/abi/bind"
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/coreth/rpc"
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/coreth/accounts/abi/bind"
+	"lux.network/coreth/params"
+	"lux.network/coreth/rpc"
+	"lux.network/crypto"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
 	"github.com/stretchr/testify/require"
 )
 

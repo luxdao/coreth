@@ -7,11 +7,11 @@ import (
 	"math/big"
 	"sync"
 
-	"github.com/luxfi/coreth/params/extras"
-	"github.com/luxfi/coreth/precompile/modules"
-	"github.com/luxfi/coreth/precompile/precompileconfig"
-	"github.com/luxfi/geth/common"
-	ethparams "github.com/luxfi/geth/params"
+	"lux.network/coreth/params/extras"
+	"lux.network/coreth/precompile/modules"
+	"lux.network/coreth/precompile/precompileconfig"
+	"lux.network/geth/common"
+	ethparams "lux.network/geth/params"
 )
 
 // payloads provides access to the extra chain config and rules payloads.

@@ -18,14 +18,14 @@ import (
 	"testing"
 	"unicode"
 
-	"github.com/luxfi/coreth/core"
-	"github.com/luxfi/coreth/eth/tracers"
-	"github.com/luxfi/coreth/tests"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/core/vm"
-	"github.com/luxfi/math"
+	"lux.network/coreth/core"
+	"lux.network/coreth/eth/tracers"
+	"lux.network/coreth/tests"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/types"
+	"lux.network/geth/core/vm"
+	"lux.network/math"
 )
 
 func TestPrestateWithDiffModeANTTracer(t *testing.T) {

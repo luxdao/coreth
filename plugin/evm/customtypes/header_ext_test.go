@@ -12,15 +12,15 @@ import (
 	"testing"
 	"unsafe"
 
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/rlp"
+	"lux.network/geth/common"
+	"lux.network/geth/rlp"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
 	// TODO(arr4n) These tests were originally part of the `coreth/core/types`
 	// package so assume the presence of identifiers. A dot-import reduces PR
 	// noise during the refactoring.
-	. "github.com/luxfi/geth/core/types"
+	. "lux.network/geth/core/types"
 )
 
 func TestHeaderRLP(t *testing.T) {

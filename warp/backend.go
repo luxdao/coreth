@@ -8,14 +8,14 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/cache"
-	"github.com/luxfi/cache/lru"
-	"github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/database"
-	"github.com/luxfi/ids"
-	log "github.com/luxfi/log"
-	"github.com/luxfi/warp"
-	"github.com/luxfi/warp/payload"
+	"lux.network/cache"
+	"lux.network/cache/lru"
+	"lux.network/consensus/engine/chain/block"
+	"lux.network/database"
+	"lux.network/ids"
+	log "lux.network/log"
+	"lux.network/warp"
+	"lux.network/warp/payload"
 )
 
 var (

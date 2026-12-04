@@ -7,12 +7,12 @@ import (
 	"context"
 	"fmt"
 
-	log "github.com/luxfi/log"
+	log "lux.network/log"
 
-	warpprecompile "github.com/luxfi/coreth/precompile/contracts/warp"
-	"github.com/luxfi/crypto/bls"
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/warp"
+	warpprecompile "lux.network/coreth/precompile/contracts/warp"
+	"lux.network/crypto/bls"
+	"lux.network/math/set"
+	"lux.network/warp"
 )
 
 // Removed unused imports for tests/warp/aggregator

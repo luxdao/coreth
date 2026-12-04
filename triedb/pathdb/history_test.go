@@ -32,11 +32,11 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/rlp"
-	"github.com/luxfi/geth/trie/testutil"
-	"github.com/luxfi/geth/trie/triestate"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	"lux.network/geth/rlp"
+	"lux.network/geth/trie/testutil"
+	"lux.network/geth/trie/triestate"
 )
 
 // randomStateSet generates a random state change set.

@@ -6,14 +6,14 @@ package evm
 import (
 	"context"
 
-	"github.com/luxfi/coreth/plugin/evm/message"
-	syncHandlers "github.com/luxfi/coreth/sync/handlers"
-	"github.com/luxfi/coreth/sync/handlers/stats"
-	"github.com/luxfi/coreth/warp"
-	"github.com/luxfi/geth/ethdb"
-	"github.com/luxfi/geth/triedb"
-	"github.com/luxfi/ids"
-	log "github.com/luxfi/log"
+	"lux.network/coreth/plugin/evm/message"
+	syncHandlers "lux.network/coreth/sync/handlers"
+	"lux.network/coreth/sync/handlers/stats"
+	"lux.network/coreth/warp"
+	"lux.network/geth/ethdb"
+	"lux.network/geth/triedb"
+	"lux.network/ids"
+	log "lux.network/log"
 )
 
 var _ message.RequestHandler = (*networkHandler)(nil)

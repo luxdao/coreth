@@ -35,15 +35,15 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/coreth/plugin/evm/customrawdb"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	ethsnapshot "github.com/luxfi/geth/core/state/snapshot"
-	"github.com/luxfi/geth/core/stateconf"
-	"github.com/luxfi/geth/ethdb"
-	"github.com/luxfi/geth/metrics"
-	"github.com/luxfi/geth/triedb"
-	log "github.com/luxfi/log"
+	"lux.network/coreth/plugin/evm/customrawdb"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	ethsnapshot "lux.network/geth/core/state/snapshot"
+	"lux.network/geth/core/stateconf"
+	"lux.network/geth/ethdb"
+	"lux.network/geth/metrics"
+	"lux.network/geth/triedb"
+	log "lux.network/log"
 )
 
 const (

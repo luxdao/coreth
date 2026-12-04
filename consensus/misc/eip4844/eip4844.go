@@ -32,8 +32,8 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/coreth/params"
+	"lux.network/geth/core/types"
 )
 
 var (

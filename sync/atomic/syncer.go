@@ -10,19 +10,19 @@ import (
 	"errors"
 	"fmt"
 
-	atomicstate "github.com/luxfi/coreth/plugin/evm/atomic/state"
+	atomicstate "lux.network/coreth/plugin/evm/atomic/state"
 
-	"github.com/luxfi/database/versiondb"
-	"github.com/luxfi/util/wrappers"
+	"lux.network/database/versiondb"
+	"lux.network/util/wrappers"
 
-	"github.com/luxfi/geth/common"
+	"lux.network/geth/common"
 
-	"github.com/luxfi/coreth/plugin/evm/config"
-	"github.com/luxfi/coreth/plugin/evm/message"
-	synccommon "github.com/luxfi/coreth/sync"
-	syncclient "github.com/luxfi/coreth/sync/client"
+	"lux.network/coreth/plugin/evm/config"
+	"lux.network/coreth/plugin/evm/message"
+	synccommon "lux.network/coreth/sync"
+	syncclient "lux.network/coreth/sync/client"
 
-	"github.com/luxfi/geth/trie"
+	"lux.network/geth/trie"
 )
 
 const (

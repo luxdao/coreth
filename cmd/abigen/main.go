@@ -35,12 +35,12 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/luxfi/coreth/accounts/abi/bind"
-	"github.com/luxfi/coreth/cmd/utils"
-	"github.com/luxfi/coreth/internal/flags"
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/geth/common/compiler"
-	log "github.com/luxfi/log"
+	"lux.network/coreth/accounts/abi/bind"
+	"lux.network/coreth/cmd/utils"
+	"lux.network/coreth/internal/flags"
+	"lux.network/crypto"
+	"lux.network/geth/common/compiler"
+	log "lux.network/log"
 	"github.com/urfave/cli/v2"
 )
 

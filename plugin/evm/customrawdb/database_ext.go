@@ -6,8 +6,8 @@ package customrawdb
 import (
 	"fmt"
 
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/ethdb"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/ethdb"
 )
 
 // InspectDatabase traverses the entire database and checks the size

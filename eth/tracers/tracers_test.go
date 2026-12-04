@@ -31,16 +31,16 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/luxfi/coreth/core"
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/coreth/plugin/evm/customrawdb"
-	"github.com/luxfi/coreth/tests"
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/core/vm"
-	"github.com/luxfi/geth/eth/tracers/logger"
+	"lux.network/coreth/core"
+	"lux.network/coreth/params"
+	"lux.network/coreth/plugin/evm/customrawdb"
+	"lux.network/coreth/tests"
+	"lux.network/crypto"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/types"
+	"lux.network/geth/core/vm"
+	"lux.network/geth/eth/tracers/logger"
 )
 
 func BenchmarkPrestateTracer(b *testing.B) {

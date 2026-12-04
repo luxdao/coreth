@@ -11,23 +11,23 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 
-	"github.com/luxfi/coreth/network"
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/coreth/sync/client/stats"
+	"lux.network/coreth/network"
+	"lux.network/coreth/params"
+	"lux.network/coreth/sync/client/stats"
 
-	"github.com/luxfi/consensus/version"
+	"lux.network/consensus/version"
 
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/geth/common"
-	log "github.com/luxfi/log"
+	"lux.network/crypto"
+	"lux.network/geth/common"
+	log "lux.network/log"
 
-	"github.com/luxfi/coreth/plugin/evm/message"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/ethdb"
-	"github.com/luxfi/geth/trie"
+	"lux.network/coreth/plugin/evm/message"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/types"
+	"lux.network/geth/ethdb"
+	"lux.network/geth/trie"
 )
 
 const (

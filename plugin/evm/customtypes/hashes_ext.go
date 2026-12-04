@@ -4,9 +4,9 @@
 package customtypes
 
 import (
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/rlp"
+	"lux.network/crypto"
+	"lux.network/geth/common"
+	"lux.network/geth/rlp"
 )
 
 // EmptyExtDataHash is the known hash of empty extdata bytes.

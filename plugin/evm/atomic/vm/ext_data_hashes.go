@@ -7,7 +7,7 @@ import (
 	_ "embed"
 	"encoding/json"
 
-	"github.com/luxfi/geth/common"
+	"lux.network/geth/common"
 )
 
 var (

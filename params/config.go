@@ -30,9 +30,9 @@ package params
 import (
 	"math/big"
 
-	"github.com/luxfi/coreth/params/extras"
-	"github.com/luxfi/coreth/utils"
-	ethparams "github.com/luxfi/geth/params"
+	"lux.network/coreth/params/extras"
+	"lux.network/coreth/utils"
+	ethparams "lux.network/geth/params"
 )
 
 // Lux ChainIDs

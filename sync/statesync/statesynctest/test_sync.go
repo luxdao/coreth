@@ -6,10 +6,10 @@ package statesynctest
 import (
 	"testing"
 
-	"github.com/luxfi/coreth/utils/utilstest"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/triedb"
+	"lux.network/coreth/utils/utilstest"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	"lux.network/geth/triedb"
 )
 
 // FillAccountsWithOverlappingStorage adds [numAccounts] randomly generated accounts to the secure trie at [root]

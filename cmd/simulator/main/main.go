@@ -11,9 +11,9 @@ import (
 	"os"
 	"strings"
 
-	"github.com/luxfi/coreth/cmd/simulator/config"
-	"github.com/luxfi/coreth/cmd/simulator/load"
-	log "github.com/luxfi/log"
+	"lux.network/coreth/cmd/simulator/config"
+	"lux.network/coreth/cmd/simulator/load"
+	log "lux.network/log"
 	"github.com/spf13/pflag"
 )
 

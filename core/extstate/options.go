@@ -4,7 +4,7 @@
 package extstate
 
 import (
-	"github.com/luxfi/coreth/utils"
+	"lux.network/coreth/utils"
 )
 
 // WorkerPool is a bounded worker pool for concurrent operations.

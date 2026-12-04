@@ -3,14 +3,14 @@ package evm
 import (
 	"path/filepath"
 
-	"github.com/luxfi/database/manager"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/ethdb"
+	"lux.network/database/manager"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/ethdb"
 )
 
 // openSourceDatabase opens a source database for import operations
 func openSourceDatabase(dataPath string) (ethdb.Database, error) {
-	// Open the source database using luxfi/database (pebbledb build tag).
+	// Open the source database using lux.network/database (pebbledb build tag).
 	db, err := manager.NewManager("", nil).New(&manager.Config{
 		Type:     "pebbledb",
 		Path:     dataPath,

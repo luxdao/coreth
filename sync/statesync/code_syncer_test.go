@@ -8,16 +8,16 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/luxfi/coreth/plugin/evm/customrawdb"
-	"github.com/luxfi/coreth/plugin/evm/message"
-	statesyncclient "github.com/luxfi/coreth/sync/client"
-	"github.com/luxfi/coreth/sync/handlers"
-	handlerstats "github.com/luxfi/coreth/sync/handlers/stats"
+	"lux.network/coreth/plugin/evm/customrawdb"
+	"lux.network/coreth/plugin/evm/message"
+	statesyncclient "lux.network/coreth/sync/client"
+	"lux.network/coreth/sync/handlers"
+	handlerstats "lux.network/coreth/sync/handlers/stats"
 
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/ethdb/memorydb"
+	"lux.network/crypto"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/ethdb/memorydb"
 
 	"github.com/stretchr/testify/assert"
 )

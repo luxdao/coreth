@@ -8,19 +8,19 @@ import (
 	"testing"
 
 	"github.com/holiman/uint256"
-	"github.com/luxfi/coreth/core/extstate"
-	. "github.com/luxfi/coreth/nativeasset"
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/state"
-	"github.com/luxfi/geth/core/tracing"
-	ethtypes "github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/core/vm"
+	"lux.network/coreth/core/extstate"
+	. "lux.network/coreth/nativeasset"
+	"lux.network/coreth/params"
+	"lux.network/geth/common"
+	"lux.network/geth/core/state"
+	"lux.network/geth/core/tracing"
+	ethtypes "lux.network/geth/core/types"
+	"lux.network/geth/core/vm"
 	"github.com/stretchr/testify/assert"
 
 	// Force import core to register the VM hooks.
 	// This allows testing the precompiles by exercising the EVM.
-	_ "github.com/luxfi/coreth/core"
+	_ "lux.network/coreth/core"
 )
 
 // CanTransfer checks whether there are enough funds in the address' account to make a transfer.

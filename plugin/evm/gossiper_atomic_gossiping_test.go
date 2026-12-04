@@ -15,13 +15,13 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/coreth/plugin/evm/atomic"
+	"lux.network/coreth/plugin/evm/atomic"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/p2p"
-	"github.com/luxfi/vm/proto/pb/sdk"
-	"github.com/luxfi/warp"
+	"lux.network/ids"
+	"lux.network/math/set"
+	"lux.network/p2p"
+	"lux.network/vm/proto/pb/sdk"
+	"lux.network/warp"
 	"github.com/stretchr/testify/assert"
 	"google.golang.org/protobuf/proto"
 )

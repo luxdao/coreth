@@ -8,18 +8,18 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/luxfi/coreth/plugin/evm/atomic"
+	"lux.network/coreth/plugin/evm/atomic"
 
-	"github.com/luxfi/geth/common"
-	log "github.com/luxfi/log"
+	"lux.network/geth/common"
+	log "lux.network/log"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/prefixdb"
-	"github.com/luxfi/database/versiondb"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/util"
-	"github.com/luxfi/util/wrappers"
+	"lux.network/constants"
+	"lux.network/database"
+	"lux.network/database/prefixdb"
+	"lux.network/database/versiondb"
+	"lux.network/ids"
+	"lux.network/util"
+	"lux.network/util/wrappers"
 )
 
 const (

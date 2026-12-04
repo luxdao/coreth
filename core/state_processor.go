@@ -31,13 +31,13 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/luxfi/coreth/consensus"
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/state"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/core/vm"
-	log "github.com/luxfi/log"
+	"lux.network/coreth/consensus"
+	"lux.network/coreth/params"
+	"lux.network/geth/common"
+	"lux.network/geth/core/state"
+	"lux.network/geth/core/types"
+	"lux.network/geth/core/vm"
+	log "lux.network/log"
 )
 
 // StateProcessor is a basic Processor, which takes care of transitioning

@@ -7,11 +7,11 @@ import (
 	"context"
 	"errors"
 
-	"github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/coreth/plugin/evm/message"
-	syncclient "github.com/luxfi/coreth/sync/client"
-	"github.com/luxfi/database/versiondb"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/consensus/engine/chain/block"
+	"lux.network/coreth/plugin/evm/message"
+	syncclient "lux.network/coreth/sync/client"
+	"lux.network/database/versiondb"
+	"lux.network/geth/core/types"
 )
 
 var (

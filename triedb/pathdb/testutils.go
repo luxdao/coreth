@@ -33,10 +33,10 @@ import (
 
 	"slices"
 
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/trie/trienode"
-	"github.com/luxfi/geth/trie/triestate"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	"lux.network/geth/trie/trienode"
+	"lux.network/geth/trie/triestate"
 )
 
 // testHasher is a test utility for computing root hash of a batch of state

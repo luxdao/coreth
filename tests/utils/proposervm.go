@@ -9,13 +9,13 @@ import (
 	"math/big"
 	"time"
 
-	"github.com/luxfi/coreth/accounts/abi/bind"
-	"github.com/luxfi/coreth/ethclient"
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	ethparams "github.com/luxfi/geth/params"
-	log "github.com/luxfi/log"
+	"lux.network/coreth/accounts/abi/bind"
+	"lux.network/coreth/ethclient"
+	"lux.network/coreth/params"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	ethparams "lux.network/geth/params"
+	log "lux.network/log"
 )
 
 const expectedBlockHeight = 2

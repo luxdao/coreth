@@ -39,16 +39,16 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/luxfi/coreth/consensus"
-	"github.com/luxfi/coreth/consensus/dummy"
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/coreth/plugin/evm/upgrade/dynamicfee"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/core/vm"
-	"github.com/luxfi/geth/ethdb"
-	"github.com/luxfi/geth/ethdb/zapdb"
+	"lux.network/coreth/consensus"
+	"lux.network/coreth/consensus/dummy"
+	"lux.network/coreth/params"
+	"lux.network/coreth/plugin/evm/upgrade/dynamicfee"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/types"
+	"lux.network/geth/core/vm"
+	"lux.network/geth/ethdb"
+	"lux.network/geth/ethdb/zapdb"
 )
 
 // snapshotTestBasic wraps the common testing fields in the snapshot tests.

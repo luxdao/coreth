@@ -10,13 +10,13 @@ import (
 	"math"
 	"testing"
 
-	validators "github.com/luxfi/consensus/validator"
-	"github.com/luxfi/consensus/validator/validatorsmock"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/crypto/bls"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/warp"
+	validators "lux.network/consensus/validator"
+	"lux.network/consensus/validator/validatorsmock"
+	"lux.network/constants"
+	"lux.network/crypto/bls"
+	"lux.network/ids"
+	"lux.network/math/set"
+	"lux.network/warp"
 	"github.com/stretchr/testify/require"
 	"go.uber.org/mock/gomock"
 )
@@ -31,7 +31,7 @@ type signatureTest struct {
 	canonicalErr error
 }
 
-// This test copies the test coverage from https://github.com/luxfi/node/blob/0117ab96/vms/platformvm/warp/signature_test.go#L137.
+// This test copies the test coverage from https://github.com/luxdao/node/blob/0117ab96/vms/platformvm/warp/signature_test.go#L137.
 // These tests are only expected to fail if there is a breaking change in Luxd that unexpectedly changes behavior.
 func TestSignatureVerification(t *testing.T) {
 	tests := []signatureTest{

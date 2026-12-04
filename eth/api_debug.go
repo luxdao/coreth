@@ -33,17 +33,17 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/luxfi/coreth/internal/ethapi"
-	"github.com/luxfi/coreth/plugin/evm/customrawdb"
-	"github.com/luxfi/coreth/rpc"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/common/hexutil"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/state"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/rlp"
-	"github.com/luxfi/geth/trie"
-	log "github.com/luxfi/log"
+	"lux.network/coreth/internal/ethapi"
+	"lux.network/coreth/plugin/evm/customrawdb"
+	"lux.network/coreth/rpc"
+	"lux.network/geth/common"
+	"lux.network/geth/common/hexutil"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/state"
+	"lux.network/geth/core/types"
+	"lux.network/geth/rlp"
+	"lux.network/geth/trie"
+	log "lux.network/log"
 )
 
 var errDatabaseNotSupported = errors.New("database triedb scheme does not yet support this operation")

@@ -10,9 +10,9 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/coreth/metrics/metricstest"
-	"github.com/luxfi/geth/metrics"
-	"github.com/luxfi/metric"
+	"lux.network/coreth/metrics/metricstest"
+	"lux.network/geth/metrics"
+	"lux.network/metric"
 )
 
 func TestGatherer_Gather(t *testing.T) {

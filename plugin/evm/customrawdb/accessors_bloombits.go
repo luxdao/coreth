@@ -6,9 +6,9 @@ package customrawdb
 import (
 	"encoding/binary"
 
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/ethdb"
-	log "github.com/luxfi/log"
+	"lux.network/geth/common"
+	"lux.network/geth/ethdb"
+	log "lux.network/log"
 )
 
 var (

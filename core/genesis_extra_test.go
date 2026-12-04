@@ -37,13 +37,13 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/coreth/params/extras"
-	"github.com/luxfi/coreth/utils"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/triedb"
+	"lux.network/coreth/params"
+	"lux.network/coreth/params/extras"
+	"lux.network/coreth/utils"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/types"
+	"lux.network/geth/triedb"
 	"github.com/stretchr/testify/require"
 )
 

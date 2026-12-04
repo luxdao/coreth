@@ -6,11 +6,11 @@ package warp
 import (
 	"fmt"
 
-	"github.com/luxfi/coreth/precompile/contract"
-	"github.com/luxfi/coreth/precompile/modules"
-	"github.com/luxfi/coreth/precompile/precompileconfig"
+	"lux.network/coreth/precompile/contract"
+	"lux.network/coreth/precompile/modules"
+	"lux.network/coreth/precompile/precompileconfig"
 
-	"github.com/luxfi/geth/common"
+	"lux.network/geth/common"
 )
 
 var _ contract.Configurator = (*configurator)(nil)

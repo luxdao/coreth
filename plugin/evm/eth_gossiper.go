@@ -12,19 +12,19 @@ import (
 	"sync"
 	"sync/atomic"
 
-	consensusconfig "github.com/luxfi/consensus/config"
-	ethcommon "github.com/luxfi/geth/common"
-	log "github.com/luxfi/log"
-	"github.com/luxfi/metric"
+	consensusconfig "lux.network/consensus/config"
+	ethcommon "lux.network/geth/common"
+	log "lux.network/log"
+	"lux.network/metric"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/p2p/gossip"
+	"lux.network/ids"
+	"lux.network/p2p/gossip"
 
-	"github.com/luxfi/coreth/core"
-	"github.com/luxfi/coreth/core/txpool"
-	"github.com/luxfi/coreth/eth"
-	"github.com/luxfi/coreth/plugin/evm/config"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/coreth/core"
+	"lux.network/coreth/core/txpool"
+	"lux.network/coreth/eth"
+	"lux.network/coreth/plugin/evm/config"
+	"lux.network/geth/core/types"
 )
 
 // ErrClassicalTxForbidden is returned by GossipEthTxPool.Add when the

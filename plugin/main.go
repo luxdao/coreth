@@ -8,12 +8,12 @@ import (
 	"fmt"
 	"os"
 
-	log "github.com/luxfi/log"
-	"github.com/luxfi/sys/ulimit"
-	"github.com/luxfi/vm/rpc"
+	log "lux.network/log"
+	"lux.network/sys/ulimit"
+	"lux.network/vm/rpc"
 
-	"github.com/luxfi/coreth/plugin/evm"
-	"github.com/luxfi/coreth/plugin/factory"
+	"lux.network/coreth/plugin/evm"
+	"lux.network/coreth/plugin/factory"
 )
 
 func main() {

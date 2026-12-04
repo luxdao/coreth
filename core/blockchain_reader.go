@@ -28,16 +28,16 @@
 package core
 
 import (
-	"github.com/luxfi/coreth/consensus"
-	"github.com/luxfi/coreth/core/state/snapshot"
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/state"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/core/vm"
-	"github.com/luxfi/geth/event"
-	"github.com/luxfi/geth/triedb"
+	"lux.network/coreth/consensus"
+	"lux.network/coreth/core/state/snapshot"
+	"lux.network/coreth/params"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/state"
+	"lux.network/geth/core/types"
+	"lux.network/geth/core/vm"
+	"lux.network/geth/event"
+	"lux.network/geth/triedb"
 )
 
 // CurrentHeader retrieves the current head header of the canonical chain. The

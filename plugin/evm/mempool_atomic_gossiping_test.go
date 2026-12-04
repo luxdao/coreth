@@ -12,13 +12,13 @@ import (
 	"context"
 	"testing"
 
-	"github.com/luxfi/coreth/plugin/evm/atomic"
-	atomictxpool "github.com/luxfi/coreth/plugin/evm/atomic/txpool"
+	"lux.network/coreth/plugin/evm/atomic"
+	atomictxpool "lux.network/coreth/plugin/evm/atomic/txpool"
 
-	"github.com/luxfi/consensus/core"
-	"github.com/luxfi/coreth/plugin/evm/extension"
-	"github.com/luxfi/upgrade/upgradetest"
-	"github.com/luxfi/vm/chain"
+	"lux.network/consensus/core"
+	"lux.network/coreth/plugin/evm/extension"
+	"lux.network/upgrade/upgradetest"
+	"lux.network/vm/chain"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )

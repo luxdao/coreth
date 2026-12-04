@@ -8,9 +8,9 @@ import (
 	"crypto/ecdsa"
 	"fmt"
 
-	"github.com/luxfi/coreth/ethclient"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/coreth/ethclient"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
 )
 
 var _ TxSequence[*types.Transaction] = (*txSequence)(nil)

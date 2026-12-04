@@ -4,10 +4,10 @@
 package extstate
 
 import (
-	corethsnap "github.com/luxfi/coreth/core/state/snapshot"
-	"github.com/luxfi/geth/core/state"
-	"github.com/luxfi/geth/ethdb"
-	"github.com/luxfi/geth/triedb"
+	corethsnap "lux.network/coreth/core/state/snapshot"
+	"lux.network/geth/core/state"
+	"lux.network/geth/ethdb"
+	"lux.network/geth/triedb"
 )
 
 // NewDatabase creates a new state database using the standard geth API.

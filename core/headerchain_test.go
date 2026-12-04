@@ -33,14 +33,14 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/luxfi/coreth/consensus"
-	"github.com/luxfi/coreth/consensus/dummy"
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/coreth/plugin/evm/upgrade/dynamicfee"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/core/vm"
+	"lux.network/coreth/consensus"
+	"lux.network/coreth/consensus/dummy"
+	"lux.network/coreth/params"
+	"lux.network/coreth/plugin/evm/upgrade/dynamicfee"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/types"
+	"lux.network/geth/core/vm"
 )
 
 func verifyUnbrokenCanonchain(bc *BlockChain) error {

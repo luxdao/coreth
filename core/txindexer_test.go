@@ -37,14 +37,14 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/luxfi/coreth/consensus/dummy"
-	"github.com/luxfi/coreth/core/coretest"
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/ethdb"
+	"lux.network/coreth/consensus/dummy"
+	"lux.network/coreth/core/coretest"
+	"lux.network/coreth/params"
+	"lux.network/crypto"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/types"
+	"lux.network/geth/ethdb"
 	"github.com/stretchr/testify/require"
 )
 

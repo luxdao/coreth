@@ -1,17 +1,17 @@
 <p align="center"><img src=".github/hero.svg" alt="coreth" width="880"></p>
 
-# ⚠️ DEPRECATED - Use github.com/luxfi/evm
+# ⚠️ DEPRECATED - Use lux.network/evm
 
-[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/coreth&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/coreth&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/coreth&ref=main&action=deploy)
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/coreth&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/coreth&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/coreth&ref=main&action=deploy)
 
-> **This repository has been deprecated and merged into [github.com/luxfi/evm](https://github.com/luxfi/evm).**
+> **This repository has been deprecated and merged into [lux.network/evm](https://github.com/luxdao/evm).**
 >
 > All future development will occur in the EVM repository. This repository is archived for historical reference only.
 >
 > **Migration Guide:**
-> - Replace `github.com/luxfi/coreth` imports with `github.com/luxfi/evm`
+> - Replace `lux.network/coreth` imports with `lux.network/evm`
 > - The EVM package provides unified C-Chain and L1/L2 EVM implementation
-> - See [EVM README](https://github.com/luxfi/evm) for updated documentation
+> - See [EVM README](https://github.com/luxdao/evm) for updated documentation
 
 ---
 
@@ -28,8 +28,8 @@ This chain implements the Ethereum Virtual Machine and supports Solidity smart c
 Coreth is a dependency of Luxd which is used to implement the EVM based Virtual Machine for the Lux C-Chain. In order to run with a local version of Coreth, users must update their Coreth dependency within Luxd to point to their local Coreth directory. If Coreth and Luxd are at the standard location within your GOPATH, this will look like the following:
 
 ```bash
-cd $GOPATH/src/github.com/luxfi/node
-go mod edit -replace github.com/luxfi/coreth=../coreth
+cd $GOPATH/src/lux.network/node
+go mod edit -replace lux.network/coreth=../coreth
 ```
 
 Now that Luxd depends on the local version of Coreth, we can build with the normal build script:

@@ -7,13 +7,13 @@ import (
 	"context"
 	"errors"
 
-	"github.com/luxfi/coreth/plugin/evm/message"
-	"github.com/luxfi/coreth/sync/handlers"
-	"github.com/luxfi/coreth/sync/handlers/stats"
-	"github.com/luxfi/ids"
+	"lux.network/coreth/plugin/evm/message"
+	"lux.network/coreth/sync/handlers"
+	"lux.network/coreth/sync/handlers/stats"
+	"lux.network/ids"
 
-	"github.com/luxfi/geth/metrics"
-	"github.com/luxfi/geth/triedb"
+	"lux.network/geth/metrics"
+	"lux.network/geth/triedb"
 )
 
 var (

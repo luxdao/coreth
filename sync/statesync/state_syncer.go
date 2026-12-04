@@ -8,12 +8,12 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/luxfi/coreth/core/state/snapshot"
-	synccommon "github.com/luxfi/coreth/sync"
-	syncclient "github.com/luxfi/coreth/sync/client"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/ethdb"
-	"github.com/luxfi/geth/triedb"
+	"lux.network/coreth/core/state/snapshot"
+	synccommon "lux.network/coreth/sync"
+	syncclient "lux.network/coreth/sync/client"
+	"lux.network/geth/common"
+	"lux.network/geth/ethdb"
+	"lux.network/geth/triedb"
 	"golang.org/x/sync/errgroup"
 )
 

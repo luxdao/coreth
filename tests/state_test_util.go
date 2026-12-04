@@ -29,15 +29,15 @@ package tests
 
 import (
 	"github.com/holiman/uint256"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/core/state"
-	"github.com/luxfi/geth/core/state/snapshot"
-	"github.com/luxfi/geth/core/tracing"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/ethdb"
-	"github.com/luxfi/geth/triedb"
-	"github.com/luxfi/geth/triedb/hashdb"
-	"github.com/luxfi/geth/triedb/pathdb"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/core/state"
+	"lux.network/geth/core/state/snapshot"
+	"lux.network/geth/core/tracing"
+	"lux.network/geth/core/types"
+	"lux.network/geth/ethdb"
+	"lux.network/geth/triedb"
+	"lux.network/geth/triedb/hashdb"
+	"lux.network/geth/triedb/pathdb"
 )
 
 // StateTestState groups all the state database objects together for use in tests.

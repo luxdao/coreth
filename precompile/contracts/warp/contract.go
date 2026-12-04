@@ -7,17 +7,17 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/coreth/accounts/abi"
-	"github.com/luxfi/coreth/precompile/contract"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/warp"
-	"github.com/luxfi/warp/payload"
+	"lux.network/coreth/accounts/abi"
+	"lux.network/coreth/precompile/contract"
+	"lux.network/geth/core/types"
+	"lux.network/warp"
+	"lux.network/warp/payload"
 
 	_ "embed"
 
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/vm"
-	"github.com/luxfi/math"
+	"lux.network/geth/common"
+	"lux.network/geth/core/vm"
+	"lux.network/math"
 )
 
 const (

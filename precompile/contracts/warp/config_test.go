@@ -9,9 +9,9 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/luxfi/coreth/precompile/precompileconfig"
-	"github.com/luxfi/coreth/precompile/precompiletest"
-	"github.com/luxfi/coreth/utils"
+	"lux.network/coreth/precompile/precompileconfig"
+	"lux.network/coreth/precompile/precompiletest"
+	"lux.network/coreth/utils"
 	"go.uber.org/mock/gomock"
 )
 

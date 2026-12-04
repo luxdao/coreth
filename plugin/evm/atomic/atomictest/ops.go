@@ -4,9 +4,9 @@
 package atomictest
 
 import (
-	"github.com/luxfi/coreth/plugin/evm/atomic"
-	"github.com/luxfi/ids"
-	luxatomic "github.com/luxfi/vm/chains/atomic"
+	"lux.network/coreth/plugin/evm/atomic"
+	"lux.network/ids"
+	luxatomic "lux.network/vm/chains/atomic"
 )
 
 func ConvertToAtomicOps(tx *atomic.Tx) (map[ids.ID]*luxatomic.Requests, error) {

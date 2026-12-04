@@ -7,8 +7,8 @@ import (
 	"context"
 	"fmt"
 
-	synccommon "github.com/luxfi/coreth/sync"
-	log "github.com/luxfi/log"
+	synccommon "lux.network/coreth/sync"
+	log "lux.network/log"
 )
 
 // SyncerTask represents a single syncer with its name for identification.

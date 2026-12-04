@@ -12,7 +12,7 @@ export const baseOptions: BaseLayoutProps = {
     },
     {
       text: 'GitHub',
-      url: 'https://github.com/luxfi/coreth',
+      url: 'https://github.com/luxdao/coreth',
     },
   ],
 };

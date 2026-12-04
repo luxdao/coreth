@@ -6,13 +6,13 @@ package evm
 import (
 	"time"
 
-	"github.com/luxfi/coreth/plugin/evm/database"
-	luxdatabase "github.com/luxfi/database"
-	"github.com/luxfi/database/prefixdb"
-	"github.com/luxfi/database/versiondb"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	log "github.com/luxfi/log"
+	"lux.network/coreth/plugin/evm/database"
+	luxdatabase "lux.network/database"
+	"lux.network/database/prefixdb"
+	"lux.network/database/versiondb"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	log "lux.network/log"
 )
 
 // initializeDBs initializes the databases used by the VM.

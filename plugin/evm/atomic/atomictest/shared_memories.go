@@ -6,11 +6,11 @@ package atomictest
 import (
 	"testing"
 
-	consensustest "github.com/luxfi/consensus/test/helpers"
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/vm/chains/atomic"
+	consensustest "lux.network/consensus/test/helpers"
+	"lux.network/database"
+	"lux.network/database/memdb"
+	"lux.network/ids"
+	"lux.network/vm/chains/atomic"
 	"github.com/stretchr/testify/require"
 )
 

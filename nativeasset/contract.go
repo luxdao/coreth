@@ -8,10 +8,10 @@ import (
 	"math/big"
 
 	"github.com/holiman/uint256"
-	"github.com/luxfi/coreth/precompile/contract"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/vm"
-	log "github.com/luxfi/log"
+	"lux.network/coreth/precompile/contract"
+	"lux.network/geth/common"
+	"lux.network/geth/core/vm"
+	log "lux.network/log"
 )
 
 // PrecompiledContractsApricot contains the default set of pre-compiled Ethereum

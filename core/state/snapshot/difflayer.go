@@ -39,9 +39,9 @@ import (
 	"slices"
 
 	bloomfilter "github.com/holiman/bloomfilter/v2"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/rlp"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	"lux.network/geth/rlp"
 )
 
 var (

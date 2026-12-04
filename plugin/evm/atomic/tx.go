@@ -11,22 +11,22 @@ import (
 	"sort"
 
 	"github.com/holiman/uint256"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/tracing"
+	"lux.network/geth/common"
+	"lux.network/geth/core/tracing"
 
-	"github.com/luxfi/coreth/params/extras"
+	"lux.network/coreth/params/extras"
 
-	consensusctx "github.com/luxfi/consensus/context"
-	"github.com/luxfi/crypto/hash"
-	"github.com/luxfi/crypto/secp256k1"
-	"github.com/luxfi/ids"
-	luxfiids "github.com/luxfi/ids"
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/p2p/gossip"
-	"github.com/luxfi/util/wrappers"
-	"github.com/luxfi/utxo/secp256k1fx"
-	"github.com/luxfi/vm/chains/atomic"
-	"github.com/luxfi/vm/components/verify"
+	consensusctx "lux.network/consensus/context"
+	"lux.network/crypto/hash"
+	"lux.network/crypto/secp256k1"
+	"lux.network/ids"
+	luxfiids "lux.network/ids"
+	"lux.network/math/set"
+	"lux.network/p2p/gossip"
+	"lux.network/util/wrappers"
+	"lux.network/utxo/secp256k1fx"
+	"lux.network/vm/chains/atomic"
+	"lux.network/vm/components/verify"
 )
 
 var _ gossip.Gossipable = (*Tx)(nil)

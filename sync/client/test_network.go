@@ -7,9 +7,9 @@ import (
 	"context"
 	"errors"
 
-	"github.com/luxfi/consensus/version"
-	"github.com/luxfi/coreth/network"
-	"github.com/luxfi/ids"
+	"lux.network/consensus/version"
+	"lux.network/coreth/network"
+	"lux.network/ids"
 )
 
 var _ network.SyncedNetworkClient = (*testNetwork)(nil)

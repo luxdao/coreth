@@ -5,8 +5,8 @@
 package eth
 
 import (
-	"github.com/luxfi/coreth/core"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/coreth/core"
+	"lux.network/geth/core/types"
 )
 
 const blocksToKeep = 604_800 // Approx. 2 weeks worth of blocks assuming 2s block time

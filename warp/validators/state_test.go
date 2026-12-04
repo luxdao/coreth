@@ -7,11 +7,11 @@ import (
 	"context"
 	"testing"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/ids"
+	"lux.network/constants"
+	"lux.network/ids"
 
-	validators "github.com/luxfi/consensus/validator"
-	"github.com/luxfi/consensus/validator/validatorsmock"
+	validators "lux.network/consensus/validator"
+	"lux.network/consensus/validator/validatorsmock"
 	"github.com/stretchr/testify/require"
 	"go.uber.org/mock/gomock"
 )

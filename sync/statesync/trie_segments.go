@@ -10,16 +10,16 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/luxfi/coreth/plugin/evm/customrawdb"
-	"github.com/luxfi/coreth/plugin/evm/message"
-	syncclient "github.com/luxfi/coreth/sync/client"
-	"github.com/luxfi/coreth/utils"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/ethdb"
-	"github.com/luxfi/geth/trie"
-	log "github.com/luxfi/log"
-	"github.com/luxfi/util/wrappers"
+	"lux.network/coreth/plugin/evm/customrawdb"
+	"lux.network/coreth/plugin/evm/message"
+	syncclient "lux.network/coreth/sync/client"
+	"lux.network/coreth/utils"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/ethdb"
+	"lux.network/geth/trie"
+	log "lux.network/log"
+	"lux.network/util/wrappers"
 )
 
 var (

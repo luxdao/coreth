@@ -9,17 +9,17 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/luxfi/coreth/params/extras"
-	"github.com/luxfi/coreth/plugin/evm/atomic"
-	"github.com/luxfi/coreth/plugin/evm/extension"
-	"github.com/luxfi/crypto/secp256k1"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/proto/p/fx"
-	"github.com/luxfi/runtime"
-	lux "github.com/luxfi/utxo"
-	"github.com/luxfi/utxo/secp256k1fx"
-	luxatomic "github.com/luxfi/vm/chains/atomic"
+	"lux.network/coreth/params/extras"
+	"lux.network/coreth/plugin/evm/atomic"
+	"lux.network/coreth/plugin/evm/extension"
+	"lux.network/crypto/secp256k1"
+	"lux.network/ids"
+	"lux.network/math/set"
+	"lux.network/proto/p/fx"
+	"lux.network/runtime"
+	lux "lux.network/utxo"
+	"lux.network/utxo/secp256k1fx"
+	luxatomic "lux.network/vm/chains/atomic"
 )
 
 var _ atomic.Visitor = (*semanticVerifier)(nil)

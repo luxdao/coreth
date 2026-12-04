@@ -4,8 +4,8 @@
 package extras
 
 import (
-	"github.com/luxfi/coreth/precompile/precompileconfig"
-	"github.com/luxfi/geth/common"
+	"lux.network/coreth/precompile/precompileconfig"
+	"lux.network/geth/common"
 )
 
 type Rules struct {

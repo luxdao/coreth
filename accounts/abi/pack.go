@@ -33,8 +33,8 @@ import (
 	"math/big"
 	"reflect"
 
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/math"
+	"lux.network/geth/common"
+	"lux.network/math"
 )
 
 // packBytesSlice packs the given bytes as [L, V] as the canonical representation

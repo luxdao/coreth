@@ -6,7 +6,7 @@ package metricstest
 import (
 	"testing"
 
-	"github.com/luxfi/geth/metrics"
+	"lux.network/geth/metrics"
 )
 
 // WithMetrics enables go-ethereum metrics globally for the test.

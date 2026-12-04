@@ -32,9 +32,9 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/trie/trienode"
-	"github.com/luxfi/geth/trie/triestate"
+	"lux.network/geth/common"
+	"lux.network/geth/trie/trienode"
+	"lux.network/geth/trie/triestate"
 )
 
 // layerTree is a group of state layers identified by the state root.

@@ -34,9 +34,9 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/coreth/params/extras"
-	"github.com/luxfi/coreth/utils"
+	"lux.network/coreth/params"
+	"lux.network/coreth/params/extras"
+	"lux.network/coreth/utils"
 )
 
 // Forks table defines supported forks and their chain config.

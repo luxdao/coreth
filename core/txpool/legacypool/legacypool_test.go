@@ -41,16 +41,16 @@ import (
 	"time"
 
 	"github.com/holiman/uint256"
-	"github.com/luxfi/coreth/core"
-	"github.com/luxfi/coreth/core/txpool"
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/state"
-	"github.com/luxfi/geth/core/tracing"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/event"
-	"github.com/luxfi/geth/trie"
+	"lux.network/coreth/core"
+	"lux.network/coreth/core/txpool"
+	"lux.network/coreth/params"
+	"lux.network/crypto"
+	"lux.network/geth/common"
+	"lux.network/geth/core/state"
+	"lux.network/geth/core/tracing"
+	"lux.network/geth/core/types"
+	"lux.network/geth/event"
+	"lux.network/geth/trie"
 )
 
 var (

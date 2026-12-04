@@ -6,7 +6,7 @@ package evm
 import (
 	"context"
 
-	"github.com/luxfi/consensus/engine/chain/block"
+	"lux.network/consensus/engine/chain/block"
 )
 
 // HealthCheck returns health status of this chain.

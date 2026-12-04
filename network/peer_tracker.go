@@ -8,14 +8,14 @@ import (
 	"math/rand"
 	"time"
 
-	"github.com/luxfi/consensus/version"
-	"github.com/luxfi/ids"
-	utils_math "github.com/luxfi/math"
-	"github.com/luxfi/math/set"
+	"lux.network/consensus/version"
+	"lux.network/ids"
+	utils_math "lux.network/math"
+	"lux.network/math/set"
 
-	log "github.com/luxfi/log"
+	log "lux.network/log"
 
-	"github.com/luxfi/geth/metrics"
+	"lux.network/geth/metrics"
 )
 
 const (

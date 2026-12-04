@@ -6,8 +6,8 @@ package extras
 import (
 	"encoding/json"
 
-	"github.com/luxfi/coreth/precompile/modules"
-	"github.com/luxfi/coreth/precompile/precompileconfig"
+	"lux.network/coreth/precompile/modules"
+	"lux.network/coreth/precompile/precompileconfig"
 )
 
 type Precompiles map[string]precompileconfig.Config

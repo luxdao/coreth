@@ -25,11 +25,11 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/luxfi/coreth/core"
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/coreth/plugin/evm/upgrade/lp176"
-	ethereum "github.com/luxfi/geth"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/coreth/core"
+	"lux.network/coreth/params"
+	"lux.network/coreth/plugin/evm/upgrade/lp176"
+	ethereum "lux.network/geth"
+	"lux.network/geth/core/types"
 )
 
 // Tests that the simulator starts with the initial gas limit in the genesis block,

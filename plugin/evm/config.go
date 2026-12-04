@@ -4,8 +4,8 @@
 package evm
 
 import (
-	"github.com/luxfi/coreth/core/txpool/legacypool"
-	"github.com/luxfi/coreth/plugin/evm/config"
+	"lux.network/coreth/core/txpool/legacypool"
+	"lux.network/coreth/plugin/evm/config"
 )
 
 // defaultTxPoolConfig uses [legacypool.DefaultConfig] to make a [config.TxPoolConfig]

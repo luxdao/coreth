@@ -4,13 +4,13 @@
 package factory
 
 import (
-	atomicvm "github.com/luxfi/coreth/plugin/evm/atomic/vm"
-	"github.com/luxfi/ids"
-	log "github.com/luxfi/log"
-	"github.com/luxfi/vm/chain"
-	"github.com/luxfi/vm/manager"
+	atomicvm "lux.network/coreth/plugin/evm/atomic/vm"
+	"lux.network/ids"
+	log "lux.network/log"
+	"lux.network/vm/chain"
+	"lux.network/vm/manager"
 
-	"github.com/luxfi/coreth/plugin/evm"
+	"lux.network/coreth/plugin/evm"
 )
 
 var (

@@ -8,8 +8,8 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/vm/components/gas"
+	"lux.network/geth/common"
+	"lux.network/vm/components/gas"
 	"github.com/stretchr/testify/require"
 )
 

@@ -30,7 +30,7 @@ package core
 import (
 	"sync"
 
-	"github.com/luxfi/geth/core/types"
+	"lux.network/geth/core/types"
 )
 
 // txSenderCacherRequest is a request for recovering transaction senders with a

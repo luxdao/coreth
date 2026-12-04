@@ -45,9 +45,9 @@ import (
 
 	"slices"
 
-	"github.com/luxfi/coreth/core"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/rlp"
+	"lux.network/coreth/core"
+	"lux.network/geth/common"
+	"lux.network/geth/rlp"
 )
 
 type allocItem struct {

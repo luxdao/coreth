@@ -9,17 +9,17 @@ import (
 	"slices"
 
 	"github.com/holiman/uint256"
-	consensusctx "github.com/luxfi/consensus/context"
-	"github.com/luxfi/coreth/nativeasset"
-	"github.com/luxfi/coreth/params/extras"
-	"github.com/luxfi/coreth/precompile/contract"
-	"github.com/luxfi/coreth/precompile/modules"
-	"github.com/luxfi/coreth/precompile/precompileconfig"
-	"github.com/luxfi/coreth/predicate"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/tracing"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/core/vm"
+	consensusctx "lux.network/consensus/context"
+	"lux.network/coreth/nativeasset"
+	"lux.network/coreth/params/extras"
+	"lux.network/coreth/precompile/contract"
+	"lux.network/coreth/precompile/modules"
+	"lux.network/coreth/precompile/precompileconfig"
+	"lux.network/coreth/predicate"
+	"lux.network/geth/common"
+	"lux.network/geth/core/tracing"
+	"lux.network/geth/core/types"
+	"lux.network/geth/core/vm"
 )
 
 type RulesExtra extras.Rules

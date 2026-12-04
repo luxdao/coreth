@@ -7,10 +7,10 @@ import (
 	"math/big"
 
 	"github.com/holiman/uint256"
-	"github.com/luxfi/coreth/core/extstate"
-	"github.com/luxfi/coreth/plugin/evm/atomic"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/tracing"
+	"lux.network/coreth/core/extstate"
+	"lux.network/coreth/plugin/evm/atomic"
+	"lux.network/geth/common"
+	"lux.network/geth/core/tracing"
 )
 
 // stateDBWrapper adapts extstate.StateDB to the atomic.StateDB interface

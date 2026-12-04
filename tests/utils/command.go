@@ -12,8 +12,8 @@ import (
 	"time"
 
 	"github.com/go-cmd/cmd"
-	log "github.com/luxfi/log"
-	"github.com/luxfi/vm/api/health"
+	log "lux.network/log"
+	"lux.network/vm/api/health"
 	"github.com/onsi/ginkgo/v2"
 	"github.com/stretchr/testify/require"
 )

@@ -10,73 +10,73 @@ import (
 	"math/big"
 
 	"github.com/holiman/uint256"
-	corethcontract "github.com/luxfi/coreth/precompile/contract"
-	corethmods "github.com/luxfi/coreth/precompile/modules"
-	corethconfig "github.com/luxfi/coreth/precompile/precompileconfig"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/tracing"
-	ethtypes "github.com/luxfi/geth/core/types"
+	corethcontract "lux.network/coreth/precompile/contract"
+	corethmods "lux.network/coreth/precompile/modules"
+	corethconfig "lux.network/coreth/precompile/precompileconfig"
+	"lux.network/geth/common"
+	"lux.network/geth/core/tracing"
+	ethtypes "lux.network/geth/core/types"
 
 	// Chain-integrated precompiles (stay in coreth)
-	_ "github.com/luxfi/coreth/precompile/contracts/warp"
+	_ "lux.network/coreth/precompile/contracts/warp"
 
 	// External precompile packages
-	precompilecontract "github.com/luxfi/precompile/contract"
-	precompilemods "github.com/luxfi/precompile/modules"
-	precompileconfig "github.com/luxfi/precompile/precompileconfig"
+	precompilecontract "lux.network/precompile/contract"
+	precompilemods "lux.network/precompile/modules"
+	precompileconfig "lux.network/precompile/precompileconfig"
 
 	// ============================================
 	// LP-4200 Unified PQCrypto Block (0x012201..0x012208)
 	// ============================================
-	_ "github.com/luxfi/precompile/mldsa"  // 0x012202 ML-DSA signature verification (FIPS 204)
-	_ "github.com/luxfi/precompile/mlkem"  // 0x012201 ML-KEM key encapsulation (FIPS 203)
-	_ "github.com/luxfi/precompile/slhdsa" // 0x012203 SLH-DSA stateless hash signatures (FIPS 205)
+	_ "lux.network/precompile/mldsa"  // 0x012202 ML-DSA signature verification (FIPS 204)
+	_ "lux.network/precompile/mlkem"  // 0x012201 ML-KEM key encapsulation (FIPS 203)
+	_ "lux.network/precompile/slhdsa" // 0x012203 SLH-DSA stateless hash signatures (FIPS 205)
 	// 0x012204 Pulsar (Module-LWE threshold FIPS 204) imported below under Threshold
-	_ "github.com/luxfi/precompile/p3q" // 0x012205 P3Q strict-PQ STARK verifier
+	_ "lux.network/precompile/p3q" // 0x012205 P3Q strict-PQ STARK verifier
 	// 0x012206 Corona (Ring-LWE threshold) imported below under Threshold
-	_ "github.com/luxfi/precompile/hqc"      // 0x012208 HQC (code-based KEM, family-disjoint backup)
-	_ "github.com/luxfi/precompile/magnetar" // 0x012207 Magnetar (public-DKG MPC threshold SLH-DSA, FIPS 205 byte-equal)
+	_ "lux.network/precompile/hqc"      // 0x012208 HQC (code-based KEM, family-disjoint backup)
+	_ "lux.network/precompile/magnetar" // 0x012207 Magnetar (public-DKG MPC threshold SLH-DSA, FIPS 205 byte-equal)
 
 	// ============================================
 	// Privacy/Encryption (0x0700-0x07FF)
 	// ============================================
 	// REMOVED: ecies -- secret keys in calldata are public on-chain
-	_ "github.com/luxfi/precompile/fhe"  // Fully Homomorphic Encryption
-	_ "github.com/luxfi/precompile/hpke" // HPKE seal (public-key encrypt only)
-	_ "github.com/luxfi/precompile/ring" // Ring signature verify only
+	_ "lux.network/precompile/fhe"  // Fully Homomorphic Encryption
+	_ "lux.network/precompile/hpke" // HPKE seal (public-key encrypt only)
+	_ "lux.network/precompile/ring" // Ring signature verify only
 
 	// ============================================
 	// Threshold Signatures (0x0800-0x08FF)
 	// ============================================
-	_ "github.com/luxfi/precompile/cggmp21" // CGGMP21 threshold ECDSA
-	_ "github.com/luxfi/precompile/corona"  // 0x012206 Corona (Ring-LWE threshold, FIPS-equivalent)
-	_ "github.com/luxfi/precompile/frost"   // FROST threshold Schnorr
-	_ "github.com/luxfi/precompile/pulsar"  // 0x012204 Pulsar (Module-LWE threshold FIPS 204)
+	_ "lux.network/precompile/cggmp21" // CGGMP21 threshold ECDSA
+	_ "lux.network/precompile/corona"  // 0x012206 Corona (Ring-LWE threshold, FIPS-equivalent)
+	_ "lux.network/precompile/frost"   // FROST threshold Schnorr
+	_ "lux.network/precompile/pulsar"  // 0x012204 Pulsar (Module-LWE threshold FIPS 204)
 
 	// ============================================
 	// ZK Proofs (0x0900-0x09FF)
 	// ============================================
-	_ "github.com/luxfi/precompile/kzg4844" // KZG commitments (EIP-4844)
+	_ "lux.network/precompile/kzg4844" // KZG commitments (EIP-4844)
 
 	// ============================================
 	// Curves (0x0A00-0x0AFF)
 	// ============================================
-	_ "github.com/luxfi/precompile/secp256r1" // P-256/secp256r1 verification
+	_ "lux.network/precompile/secp256r1" // P-256/secp256r1 verification
 
 	// ============================================
 	// AI Mining (0x0300-0x03FF)
 	// ============================================
-	_ "github.com/luxfi/precompile/ai" // AI mining rewards, TEE verification
+	_ "lux.network/precompile/ai" // AI mining rewards, TEE verification
 
 	// ============================================
 	// DEX (0x0400-0x04FF)
 	// ============================================
-	_ "github.com/luxfi/precompile/dex" // Uniswap v4-style DEX
+	_ "lux.network/precompile/dex" // Uniswap v4-style DEX
 
 	// ============================================
 	// Graph/Query Layer (0x0500-0x05FF)
 	// ============================================
-	_ "github.com/luxfi/precompile/graph" // GraphQL query interface
+	_ "lux.network/precompile/graph" // GraphQL query interface
 )
 
 func init() {

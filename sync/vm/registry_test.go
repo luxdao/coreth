@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	synccommon "github.com/luxfi/coreth/sync"
+	synccommon "lux.network/coreth/sync"
 	"github.com/stretchr/testify/require"
 )
 

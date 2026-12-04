@@ -9,9 +9,9 @@ import (
 	"fmt"
 	"math"
 
-	"github.com/luxfi/coreth/utils"
-	safemath "github.com/luxfi/math"
-	"github.com/luxfi/util/wrappers"
+	"lux.network/coreth/utils"
+	safemath "lux.network/math"
+	"lux.network/util/wrappers"
 )
 
 const (

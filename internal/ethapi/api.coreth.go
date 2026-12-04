@@ -8,7 +8,7 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/luxfi/geth/common/hexutil"
+	"lux.network/geth/common/hexutil"
 )
 
 const (

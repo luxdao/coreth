@@ -6,8 +6,8 @@ package modules
 import (
 	"bytes"
 
-	"github.com/luxfi/coreth/precompile/contract"
-	"github.com/luxfi/geth/common"
+	"lux.network/coreth/precompile/contract"
+	"lux.network/geth/common"
 )
 
 type Module struct {

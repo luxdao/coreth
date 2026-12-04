@@ -8,10 +8,10 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/manager"
-	"github.com/luxfi/geth/common"
-	log "github.com/luxfi/log"
+	"lux.network/database"
+	"lux.network/database/manager"
+	"lux.network/geth/common"
+	log "lux.network/log"
 )
 
 // CheckImportMode checks if we should run in import mode
@@ -37,7 +37,7 @@ func CheckImportMode(importPath string, chainDataDir string) (bool, error) {
 
 // GetImportedChainHeight reads the last block height from the import database
 func GetImportedChainHeight(importPath string) (uint64, common.Hash, error) {
-	// Open the source database using luxfi/database (pebbledb build tag).
+	// Open the source database using lux.network/database (pebbledb build tag).
 	sourceDB, err := openImportDatabase(importPath, true)
 	if err != nil {
 		return 0, common.Hash{}, fmt.Errorf("failed to open source database: %w", err)

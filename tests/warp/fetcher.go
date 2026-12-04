@@ -9,11 +9,11 @@ import (
 	"context"
 	"fmt"
 
-	warpBackend "github.com/luxfi/coreth/warp"
-	"github.com/luxfi/crypto/bls"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/warp"
-	"github.com/luxfi/warp/payload"
+	warpBackend "lux.network/coreth/warp"
+	"lux.network/crypto/bls"
+	"lux.network/ids"
+	"lux.network/warp"
+	"lux.network/warp/payload"
 )
 
 type apiFetcher struct {

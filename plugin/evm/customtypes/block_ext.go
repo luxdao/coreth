@@ -7,8 +7,8 @@ import (
 	"math/big"
 	"slices"
 
-	"github.com/luxfi/geth/common"
-	ethtypes "github.com/luxfi/geth/core/types"
+	"lux.network/geth/common"
+	ethtypes "lux.network/geth/core/types"
 )
 
 // SetBlockExtra sets the [BlockBodyExtra] `extra` in the [Block] `b`.

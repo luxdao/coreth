@@ -49,7 +49,7 @@ import (
 	"log/slog"
 
 	"github.com/hashicorp/go-bexpr"
-	log "github.com/luxfi/log"
+	log "lux.network/log"
 )
 
 // Handler is the global debugging handler.

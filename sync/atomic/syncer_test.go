@@ -11,26 +11,26 @@ import (
 	"math/rand"
 	"testing"
 
-	"github.com/luxfi/coreth/plugin/evm/atomic/atomictest"
-	"github.com/luxfi/coreth/plugin/evm/atomic/state"
+	"lux.network/coreth/plugin/evm/atomic/atomictest"
+	"lux.network/coreth/plugin/evm/atomic/state"
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/database/versiondb"
+	"lux.network/database"
+	"lux.network/database/memdb"
+	"lux.network/database/versiondb"
 
-	"github.com/luxfi/coreth/plugin/evm/config"
-	"github.com/luxfi/coreth/plugin/evm/message"
-	synccommon "github.com/luxfi/coreth/sync"
-	syncclient "github.com/luxfi/coreth/sync/client"
-	"github.com/luxfi/coreth/sync/handlers"
-	handlerstats "github.com/luxfi/coreth/sync/handlers/stats"
-	"github.com/luxfi/coreth/sync/statesync/statesynctest"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/trie"
-	"github.com/luxfi/geth/triedb"
+	"lux.network/coreth/plugin/evm/config"
+	"lux.network/coreth/plugin/evm/message"
+	synccommon "lux.network/coreth/sync"
+	syncclient "lux.network/coreth/sync/client"
+	"lux.network/coreth/sync/handlers"
+	handlerstats "lux.network/coreth/sync/handlers/stats"
+	"lux.network/coreth/sync/statesync/statesynctest"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/trie"
+	"lux.network/geth/triedb"
 )
 
 const (

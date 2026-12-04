@@ -30,7 +30,7 @@ package params
 import (
 	"math/big"
 
-	"github.com/luxfi/geth/common"
+	"lux.network/geth/common"
 )
 
 const (

@@ -7,13 +7,13 @@ import (
 	"errors"
 	"sync"
 
-	"github.com/luxfi/cache/lru"
-	"github.com/luxfi/ids"
+	"lux.network/cache/lru"
+	"lux.network/ids"
 
-	consensusctx "github.com/luxfi/consensus/context"
+	consensusctx "lux.network/consensus/context"
 
-	"github.com/luxfi/coreth/plugin/evm/atomic"
-	log "github.com/luxfi/log"
+	"lux.network/coreth/plugin/evm/atomic"
+	log "lux.network/log"
 )
 
 const discardedTxsCacheSize = 50

@@ -6,7 +6,7 @@ package txpool
 import (
 	"testing"
 
-	"github.com/luxfi/coreth/plugin/evm/atomic"
+	"lux.network/coreth/plugin/evm/atomic"
 
 	"github.com/stretchr/testify/assert"
 )

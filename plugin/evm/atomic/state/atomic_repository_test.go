@@ -6,20 +6,20 @@ package state
 import (
 	"testing"
 
-	"github.com/luxfi/coreth/plugin/evm/atomic"
-	"github.com/luxfi/coreth/plugin/evm/atomic/atomictest"
+	"lux.network/coreth/plugin/evm/atomic"
+	"lux.network/coreth/plugin/evm/atomic/atomictest"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/prefixdb"
-	"github.com/luxfi/database/versiondb"
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/util"
-	"github.com/luxfi/util/wrappers"
-	luxatomic "github.com/luxfi/vm/chains/atomic"
+	"lux.network/database"
+	"lux.network/database/prefixdb"
+	"lux.network/database/versiondb"
+	"lux.network/math/set"
+	"lux.network/util"
+	"lux.network/util/wrappers"
+	luxatomic "lux.network/vm/chains/atomic"
 	"github.com/stretchr/testify/assert"
 
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/ids"
+	"lux.network/database/memdb"
+	"lux.network/ids"
 )
 
 // addTxs writes [txsPerHeight] txs for heights ranging in [fromHeight, toHeight) directly to [acceptedAtomicTxDB],

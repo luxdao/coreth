@@ -1,13 +1,13 @@
 # DEPRECATED: coreth
 
-**This package is deprecated. Use `github.com/luxfi/evm` instead.**
+**This package is deprecated. Use `lux.network/evm` instead.**
 
 ## Migration Status
 
 As of January 2025, the Lux C-Chain and subnet EVM implementation has been consolidated into a single canonical package:
 
-- **Canonical package**: `github.com/luxfi/evm`
-- **Deprecated package**: `github.com/luxfi/coreth` (this repo)
+- **Canonical package**: `lux.network/evm`
+- **Deprecated package**: `lux.network/coreth` (this repo)
 
 ## Why the Change
 
@@ -20,33 +20,33 @@ As of January 2025, the Lux C-Chain and subnet EVM implementation has been conso
 Replace imports:
 ```go
 // OLD (deprecated)
-import "github.com/luxfi/coreth/..."
+import "lux.network/coreth/..."
 
 // NEW (canonical)
-import "github.com/luxfi/evm/..."
+import "lux.network/evm/..."
 ```
 
 Update go.mod:
 ```
 // Remove
-require github.com/luxfi/coreth v1.x.x
+require lux.network/coreth v1.x.x
 
 // Add
-require github.com/luxfi/evm v0.8.x
+require lux.network/evm v0.8.x
 ```
 
 ## Package Mapping
 
 | coreth path | evm path |
 |-------------|----------|
-| `github.com/luxfi/coreth/core` | `github.com/luxfi/evm/core` |
-| `github.com/luxfi/coreth/params` | `github.com/luxfi/evm/params` |
-| `github.com/luxfi/coreth/plugin/evm` | `github.com/luxfi/evm/plugin/evm` |
-| `github.com/luxfi/coreth/eth` | `github.com/luxfi/evm/eth` |
+| `lux.network/coreth/core` | `lux.network/evm/core` |
+| `lux.network/coreth/params` | `lux.network/evm/params` |
+| `lux.network/coreth/plugin/evm` | `lux.network/evm/plugin/evm` |
+| `lux.network/coreth/eth` | `lux.network/evm/eth` |
 
 ## Historic Chain Compatibility
 
-The `github.com/luxfi/evm` package maintains full compatibility with historic Lux C-Chain blocks:
+The `lux.network/evm` package maintains full compatibility with historic Lux C-Chain blocks:
 - Genesis hash: `0x3f4fa2a0b0ce089f52bf0ae9199c75ffdd76ecafc987794050cb0d286f1ec61e`
 - Chain ID: 96369
 - SubnetEVM gas accounting rules supported via `subnetEVMTimestamp` config
@@ -59,4 +59,4 @@ The `github.com/luxfi/evm` package maintains full compatibility with historic Lu
 
 ## Questions
 
-For migration assistance, open an issue in `github.com/luxfi/evm`.
+For migration assistance, open an issue in `lux.network/evm`.

@@ -6,7 +6,7 @@ package precompiletest
 import (
 	"testing"
 
-	"github.com/luxfi/coreth/precompile/precompileconfig"
+	"lux.network/coreth/precompile/precompileconfig"
 	"github.com/stretchr/testify/require"
 	"go.uber.org/mock/gomock"
 )

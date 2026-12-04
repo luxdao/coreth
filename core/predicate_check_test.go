@@ -7,12 +7,12 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/coreth/precompile/precompileconfig"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/math/set"
+	"lux.network/consensus/engine/chain/block"
+	"lux.network/coreth/params"
+	"lux.network/coreth/precompile/precompileconfig"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
+	"lux.network/math/set"
 	"github.com/stretchr/testify/require"
 	"go.uber.org/mock/gomock"
 )

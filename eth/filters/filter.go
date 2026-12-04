@@ -33,11 +33,11 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/luxfi/coreth/core/bloombits"
-	"github.com/luxfi/coreth/plugin/evm/customlogs"
-	"github.com/luxfi/coreth/rpc"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/coreth/core/bloombits"
+	"lux.network/coreth/plugin/evm/customlogs"
+	"lux.network/coreth/rpc"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
 )
 
 // Filter can be used to retrieve and filter logs.

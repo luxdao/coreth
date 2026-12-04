@@ -8,14 +8,14 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/coreth/plugin/evm/message"
-	"github.com/luxfi/ids"
+	"lux.network/coreth/plugin/evm/message"
+	"lux.network/ids"
 
-	"github.com/luxfi/consensus/engine/chain/block"
+	"lux.network/consensus/engine/chain/block"
 
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/util/wrappers"
+	"lux.network/crypto"
+	"lux.network/geth/common"
+	"lux.network/util/wrappers"
 )
 
 var (

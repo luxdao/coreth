@@ -35,11 +35,11 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/luxfi/coreth/rpc"
-	ethereum "github.com/luxfi/geth"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/common/hexutil"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/coreth/rpc"
+	ethereum "lux.network/geth"
+	"lux.network/geth/common"
+	"lux.network/geth/common/hexutil"
+	"lux.network/geth/core/types"
 )
 
 // Client defines typed wrappers for the Ethereum RPC API.

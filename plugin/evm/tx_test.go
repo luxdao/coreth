@@ -15,23 +15,23 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/luxfi/coreth/plugin/evm/atomic"
-	atomicvm "github.com/luxfi/coreth/plugin/evm/atomic/vm"
+	"lux.network/coreth/plugin/evm/atomic"
+	atomicvm "lux.network/coreth/plugin/evm/atomic/vm"
 
-	consensusctx "github.com/luxfi/consensus/context"
-	commonEng "github.com/luxfi/consensus/core"
+	consensusctx "lux.network/consensus/context"
+	commonEng "lux.network/consensus/core"
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/geth/common"
+	"lux.network/geth/common"
 
-	"github.com/luxfi/coreth/core/extstate"
-	"github.com/luxfi/coreth/params/extras"
-	"github.com/luxfi/coreth/utils"
+	"lux.network/coreth/core/extstate"
+	"lux.network/coreth/params/extras"
+	"lux.network/coreth/utils"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/upgrade/upgradetest"
-	luxatomic "github.com/luxfi/vm/chains/atomic"
+	"lux.network/ids"
+	"lux.network/upgrade/upgradetest"
+	luxatomic "lux.network/vm/chains/atomic"
 )
 
 func TestCalculateDynamicFee(t *testing.T) {

@@ -34,13 +34,13 @@ import (
 	"math"
 	"math/big"
 
-	"github.com/luxfi/coreth/core"
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/state"
-	"github.com/luxfi/geth/core/types"
-	"github.com/luxfi/geth/core/vm"
-	log "github.com/luxfi/log"
+	"lux.network/coreth/core"
+	"lux.network/coreth/params"
+	"lux.network/geth/common"
+	"lux.network/geth/core/state"
+	"lux.network/geth/core/types"
+	"lux.network/geth/core/vm"
+	log "lux.network/log"
 )
 
 // Options are the contextual parameters to execute the requested call.

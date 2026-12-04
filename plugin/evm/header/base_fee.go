@@ -7,8 +7,8 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/luxfi/coreth/params/extras"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/coreth/params/extras"
+	"lux.network/geth/core/types"
 )
 
 // BaseFee takes the previous header and the timestamp of its child block and

@@ -7,7 +7,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/luxfi/coreth/plugin/evm/customtypes"
+	"lux.network/coreth/plugin/evm/customtypes"
 )
 
 const TestnetAPIURI = "https://api.lux-test.network"

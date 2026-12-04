@@ -5,14 +5,14 @@ package atomic
 import (
 	"fmt"
 
-	"github.com/luxfi/coreth/plugin/evm/atomic/state"
+	"lux.network/coreth/plugin/evm/atomic/state"
 
-	"github.com/luxfi/consensus/engine/chain/block"
+	"lux.network/consensus/engine/chain/block"
 
-	"github.com/luxfi/coreth/sync"
+	"lux.network/coreth/sync"
 
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/geth/common"
+	"lux.network/geth/core/types"
 )
 
 var _ sync.SummaryProvider = (*SummaryProvider)(nil)

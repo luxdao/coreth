@@ -1,24 +1,24 @@
 // Copyright (C) 2019-2026, Lux Industries, Inc. All rights reserved.
 // See the file LICENSE for licensing terms.
 
-// Package secpfx wires luxfi/utxo/secp256k1fx into the atomic-tx
-// subsystem behind a small adapter. After luxfi/utxo dropped runtime
+// Package secpfx wires lux.network/utxo/secp256k1fx into the atomic-tx
+// subsystem behind a small adapter. After lux.network/utxo dropped runtime
 // codec.Registry from its secp256k1fx.VM contract (ZAP-native: wire
-// schemas are compile-time static, see luxfi/utxo/secp256k1fx/vm.go),
+// schemas are compile-time static, see lux.network/utxo/secp256k1fx/vm.go),
 // the Fx machinery only needs Clock + Logger from the host VM. This
 // adapter provides exactly that — no codec dependency leaks back into
 // plugin/evm/atomic/.
 //
 // Wave 2G-Internal of the codec rip (#101): direct imports of
-// github.com/luxfi/codec / linearcodec are gone; the adapter is
+// lux.network/codec / linearcodec are gone; the adapter is
 // codec-free in source as well as in semantics.
 package secpfx
 
 import (
-	"github.com/luxfi/crypto/secp256k1"
-	"github.com/luxfi/log"
-	"github.com/luxfi/timer/mockable"
-	"github.com/luxfi/utxo/secp256k1fx"
+	"lux.network/crypto/secp256k1"
+	"lux.network/log"
+	"lux.network/timer/mockable"
+	"lux.network/utxo/secp256k1fx"
 )
 
 // Host is the small surface the atomic-tx VM provides to the Fx.
@@ -59,7 +59,7 @@ func New(host Host) (*Adapter, error) {
 }
 
 // Initialize is a no-op — the Adapter already initialized its wrapped
-// Fx in [New]. It exists so the Adapter satisfies the luxfi/proto/p/fx.Fx
+// Fx in [New]. It exists so the Adapter satisfies the lux.network/proto/p/fx.Fx
 // interface that downstream verifiers depend on; calling Initialize a
 // second time would re-run secp256k1fx.Fx.Initialize with the host VM
 // reference, which is unsupported.
@@ -77,13 +77,13 @@ func (a *Adapter) VerifyTransfer(tx, in, cred, utxo interface{}) error {
 }
 
 // VerifyPermission forwards to the underlying Fx. Required by the
-// luxfi/proto/p/fx.Fx interface but not exercised by atomic-tx flows.
+// lux.network/proto/p/fx.Fx interface but not exercised by atomic-tx flows.
 func (a *Adapter) VerifyPermission(tx, in, cred, controlGroup interface{}) error {
 	return a.fx.VerifyPermission(tx, in, cred, controlGroup)
 }
 
 // CreateOutput forwards to the underlying Fx. Required by the
-// luxfi/proto/p/fx.Fx interface but not exercised by atomic-tx flows.
+// lux.network/proto/p/fx.Fx interface but not exercised by atomic-tx flows.
 func (a *Adapter) CreateOutput(amount uint64, controlGroup interface{}) (interface{}, error) {
 	return a.fx.CreateOutput(amount, controlGroup)
 }

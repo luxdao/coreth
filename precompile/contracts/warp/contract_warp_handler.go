@@ -6,14 +6,14 @@ package warp
 import (
 	"fmt"
 
-	"github.com/luxfi/coreth/precompile/contract"
-	"github.com/luxfi/coreth/predicate"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/vm"
-	"github.com/luxfi/math"
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/warp"
-	"github.com/luxfi/warp/payload"
+	"lux.network/coreth/precompile/contract"
+	"lux.network/coreth/predicate"
+	"lux.network/geth/common"
+	"lux.network/geth/core/vm"
+	"lux.network/math"
+	"lux.network/math/set"
+	"lux.network/warp"
+	"lux.network/warp/payload"
 )
 
 var (

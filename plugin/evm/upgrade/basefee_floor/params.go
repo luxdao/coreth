@@ -3,7 +3,7 @@
 
 package basefee_floor
 
-import "github.com/luxfi/coreth/utils"
+import "lux.network/coreth/utils"
 
 // MinBaseFee is the minimum base fee specified in ACP-125 that is allowed after
 //

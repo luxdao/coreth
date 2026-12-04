@@ -8,15 +8,15 @@ import (
 	"crypto/rand"
 	"testing"
 
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/coreth/sync/handlers/stats/statstest"
+	"lux.network/coreth/params"
+	"lux.network/coreth/sync/handlers/stats/statstest"
 
-	"github.com/luxfi/coreth/plugin/evm/message"
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/core/rawdb"
-	"github.com/luxfi/geth/ethdb/memorydb"
-	"github.com/luxfi/ids"
+	"lux.network/coreth/plugin/evm/message"
+	"lux.network/crypto"
+	"lux.network/geth/common"
+	"lux.network/geth/core/rawdb"
+	"lux.network/geth/ethdb/memorydb"
+	"lux.network/ids"
 	"github.com/stretchr/testify/assert"
 )
 

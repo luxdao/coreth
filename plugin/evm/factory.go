@@ -4,11 +4,11 @@
 package evm
 
 import (
-	log "github.com/luxfi/log"
-	"github.com/luxfi/timer/mockable"
+	log "lux.network/log"
+	"lux.network/timer/mockable"
 
-	"github.com/luxfi/coreth/plugin/evm/extension"
-	"github.com/luxfi/coreth/plugin/evm/message"
+	"lux.network/coreth/plugin/evm/extension"
+	"lux.network/coreth/plugin/evm/message"
 )
 
 // Factory is used to create a new VM instance

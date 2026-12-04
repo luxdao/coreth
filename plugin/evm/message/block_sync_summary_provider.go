@@ -3,8 +3,8 @@
 package message
 
 import (
-	"github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/consensus/engine/chain/block"
+	"lux.network/geth/core/types"
 )
 
 type BlockSyncSummaryProvider struct{}

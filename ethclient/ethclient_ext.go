@@ -8,16 +8,16 @@ import (
 	"encoding/json"
 	"math/big"
 
-	"github.com/luxfi/coreth/accounts/abi/bind"
-	"github.com/luxfi/coreth/interfaces"
-	"github.com/luxfi/coreth/rpc"
-	ethereum "github.com/luxfi/geth"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/common/hexutil"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/coreth/accounts/abi/bind"
+	"lux.network/coreth/interfaces"
+	"lux.network/coreth/rpc"
+	ethereum "lux.network/geth"
+	"lux.network/geth/common"
+	"lux.network/geth/common/hexutil"
+	"lux.network/geth/core/types"
 
 	// Force-load precompiles to trigger registration
-	_ "github.com/luxfi/coreth/precompile/registry"
+	_ "lux.network/coreth/precompile/registry"
 )
 
 // Verify that [Client] implements required interfaces

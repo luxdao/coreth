@@ -4,13 +4,13 @@
 package params
 
 import (
-	"github.com/luxfi/coreth/precompile/contract"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/precompile/mldsa"
-	"github.com/luxfi/precompile/mlkem"
-	"github.com/luxfi/precompile/slhdsa"
+	"lux.network/coreth/precompile/contract"
+	"lux.network/geth/common"
+	"lux.network/precompile/mldsa"
+	"lux.network/precompile/mlkem"
+	"lux.network/precompile/slhdsa"
 
-	pqcontract "github.com/luxfi/precompile/contract"
+	pqcontract "lux.network/precompile/contract"
 )
 
 // pqPrecompileAdapter wraps a precompiles.StatefulPrecompiledContract to implement
@@ -41,7 +41,7 @@ var PQCryptoPrecompiles = map[common.Address]contract.StatefulPrecompiledContrac
 	// SLH-DSA (FIPS 205) - Hash-based signatures
 	slhdsa.ContractSLHDSAVerifyAddress: &pqPrecompileAdapter{inner: slhdsa.SLHDSAVerifyPrecompile},
 
-	// ML-KEM (FIPS 203) - Key encapsulation (crypto in luxfi/crypto/mlkem)
+	// ML-KEM (FIPS 203) - Key encapsulation (crypto in lux.network/crypto/mlkem)
 	mlkem.ContractAddress: &pqPrecompileAdapter{inner: mlkem.MLKEMPrecompile},
 }
 

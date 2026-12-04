@@ -7,17 +7,17 @@ import (
 	"errors"
 	"fmt"
 
-	validators "github.com/luxfi/consensus/validator"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/coreth/precompile/precompileconfig"
-	"github.com/luxfi/coreth/predicate"
-	warpValidators "github.com/luxfi/coreth/warp/validators"
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/ids"
-	log "github.com/luxfi/log"
-	"github.com/luxfi/math"
-	"github.com/luxfi/warp"
-	"github.com/luxfi/warp/payload"
+	validators "lux.network/consensus/validator"
+	"lux.network/constants"
+	"lux.network/coreth/precompile/precompileconfig"
+	"lux.network/coreth/predicate"
+	warpValidators "lux.network/coreth/warp/validators"
+	"lux.network/geth/common"
+	"lux.network/ids"
+	log "lux.network/log"
+	"lux.network/math"
+	"lux.network/warp"
+	"lux.network/warp/payload"
 )
 
 const (

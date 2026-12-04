@@ -32,10 +32,10 @@ import (
 	"math/big"
 
 	lru "github.com/hashicorp/golang-lru"
-	"github.com/luxfi/coreth/core"
-	"github.com/luxfi/coreth/plugin/evm/customtypes"
-	"github.com/luxfi/coreth/rpc"
-	"github.com/luxfi/geth/core/types"
+	"lux.network/coreth/core"
+	"lux.network/coreth/plugin/evm/customtypes"
+	"lux.network/coreth/rpc"
+	"lux.network/geth/core/types"
 )
 
 // additional slots in the header cache to allow processing queries

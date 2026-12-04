@@ -35,8 +35,8 @@ import (
 
 	"slices"
 
-	"github.com/luxfi/geth/common"
-	"github.com/luxfi/geth/trie/triestate"
+	"lux.network/geth/common"
+	"lux.network/geth/trie/triestate"
 )
 
 // State history records the state changes involved in executing a block. The

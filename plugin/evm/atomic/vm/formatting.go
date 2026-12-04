@@ -6,10 +6,10 @@ package vm
 import (
 	"fmt"
 
-	"github.com/luxfi/address"
-	consensusctx "github.com/luxfi/consensus/context"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/ids"
+	"lux.network/address"
+	consensusctx "lux.network/consensus/context"
+	"lux.network/constants"
+	"lux.network/ids"
 )
 
 // ParseServiceAddress get address ID from address string, being it either localized (using address manager,

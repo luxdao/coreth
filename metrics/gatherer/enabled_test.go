@@ -13,7 +13,7 @@ import (
 	// may have false negatives.
 	"github.com/stretchr/testify/assert"
 
-	"github.com/luxfi/geth/metrics"
+	"lux.network/geth/metrics"
 )
 
 func TestMetricsEnabledByDefault(t *testing.T) {

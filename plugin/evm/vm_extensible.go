@@ -7,15 +7,15 @@ import (
 	"context"
 	"errors"
 
-	"github.com/luxfi/coreth/core"
-	"github.com/luxfi/coreth/params"
-	"github.com/luxfi/coreth/plugin/evm/config"
-	"github.com/luxfi/coreth/plugin/evm/extension"
-	vmsync "github.com/luxfi/coreth/sync/vm"
-	"github.com/luxfi/database/versiondb"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/metric"
-	"github.com/luxfi/p2p"
+	"lux.network/coreth/core"
+	"lux.network/coreth/params"
+	"lux.network/coreth/plugin/evm/config"
+	"lux.network/coreth/plugin/evm/extension"
+	vmsync "lux.network/coreth/sync/vm"
+	"lux.network/database/versiondb"
+	"lux.network/ids"
+	"lux.network/metric"
+	"lux.network/p2p"
 )
 
 // Interface compliance check removed - EVM doesn't implement network interfaces

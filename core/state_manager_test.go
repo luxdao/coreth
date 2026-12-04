@@ -12,9 +12,9 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/luxfi/geth/core/types"
+	"lux.network/geth/core/types"
 
-	"github.com/luxfi/geth/common"
+	"lux.network/geth/common"
 	"github.com/stretchr/testify/assert"
 )
 
